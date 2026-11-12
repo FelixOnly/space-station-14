@@ -68,6 +68,13 @@ namespace Content.Shared.Input
         public static readonly BoundKeyFunction CombatIndicator = "CombatIndicator"; //Corvax-Wl-indicator
         public static readonly BoundKeyFunction PaperDrawingUndo = "PaperDrawingUndo"; // WL-Changes
         public static readonly BoundKeyFunction PaperDrawingRedo = "PaperDrawingRedo"; // WL-Changes
+        public static readonly BoundKeyFunction TogglePosing = "TogglePosing";
+        public static readonly BoundKeyFunction PosingOffsetLeft = "PosingOffsetLeft";
+        public static readonly BoundKeyFunction PosingOffsetRight = "PosingOffsetRight";
+        public static readonly BoundKeyFunction PosingOffsetUp = "PosingOffsetUp";
+        public static readonly BoundKeyFunction PosingOffsetDown = "PosingOffsetDown";
+        public static readonly BoundKeyFunction PosingRotateNegative = "PosingRotateNegative";
+        public static readonly BoundKeyFunction PosingRotatePositive = "PosingRotatePositive";
 
         public static readonly BoundKeyFunction ArcadeUp = "ArcadeUp";
         public static readonly BoundKeyFunction ArcadeDown = "ArcadeDown";
