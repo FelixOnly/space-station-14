@@ -250,6 +250,7 @@
   - type: MobCollision # WL-Changes: MobCollision works for players only
   - type: StunVisuals
   - type: Dna # WL-Changes
+  - type: CPRTraining
 
 - type: entity
   abstract: true
