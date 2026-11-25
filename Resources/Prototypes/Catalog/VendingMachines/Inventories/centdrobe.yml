@@ -9,6 +9,9 @@
       ClothingUniformJumpsuitCentcomAgent: 3
       ClothingUniformJumpsuitCentcomFormal: 3
       ClothingUniformJumpskirtCentcomFormalDress: 3
+      TP14ClothingUniformJumpskirtOverseer: 2 # Trieste Port 14
+      TP14ClothingUniformFormalJumpskirtOverseer: 2 # Trieste Port 14
+      TP14ClothingUniformHighVisJumpskirtOverseer: 2 # Trieste Port 14
   - name: vending-machine-category-outerwear
     icon: { entity: ClothingOuterWinterCentcom }
     startingInventory:
@@ -29,6 +32,8 @@
       ClothingEyesGlassesSunglasses: 3
       ClothingHeadHatCentcom: 3
       ClothingHeadHatCentcomcap: 3
+      TP14ClothingHeadSolgovBucket: 2 # Trieste Port 14
+      TP14PlushieLizardJobOverseer: 1 # Trieste Port 14
       ClothingMaskGasCentcom: 3
       ClothingHeadsetCentCom: 3
     contrabandInventory:

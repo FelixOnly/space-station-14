@@ -12,6 +12,7 @@
       PlantAnalyzer: 4
       PlantBag: 3
       Bucket: 3
+      TP14ClothingHeadBucketBotany: 2 # Trieste Port 14
       MortarAndPestle: 1
       HandheldJuicer: 1
   - name: vending-machine-category-chemicals

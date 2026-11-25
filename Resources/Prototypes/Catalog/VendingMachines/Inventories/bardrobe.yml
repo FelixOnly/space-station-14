@@ -8,6 +8,7 @@
       ClothingUniformJumpsuitBartender: 2
       ClothingUniformJumpskirtBartender: 2
       ClothingUniformJumpsuitBartenderPurple: 2
+      TP14ClothingUniformOldBartenderSuit: 2 # Trieste Port 14
   - name: vending-machine-category-outerwear
     icon: { entity: ClothingOuterApronBar }
     startingInventory:

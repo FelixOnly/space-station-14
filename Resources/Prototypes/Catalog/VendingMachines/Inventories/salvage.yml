@@ -12,6 +12,13 @@
       HandheldGPSBasic: 2
       RadioHandheld: 2
       WeaponGrapplingGun: 4
-      WeaponProtoKineticAccelerator: 4
+      MiningDrill: 2 # Trieste Port 14
+      # Trieste-start: harpoons replace the proto-kinetic accelerator (from Trieste Port 14)
+      #WeaponProtoKineticAccelerator: 4
+      TP14HarpoonGun: 4
+      TP14Harpoon: 8
+      TP14HarpoonBomb: 2
+      TP14PiezoHarpoon: 2
+      # Trieste-end
     contrabandInventory:
       PlushieCarp: 1

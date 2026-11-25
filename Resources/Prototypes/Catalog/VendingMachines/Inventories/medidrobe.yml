@@ -22,6 +22,7 @@
       ClothingUniformJumpskirtNurse: 3
       ClothingUniformJumpsuitPathologist: 3
       #WL-Changes: New clothing end
+      TP14ClothingUniformJumpskirtMedicalNurseDress: 2 # Trieste Port 14
     contrabandInventory:
       ClothingUniformJumpskirtOfLife: 1
   - name: vending-machine-category-outerwear
@@ -47,6 +48,7 @@
       ClothingHeadHatSurgcapBlue: 2
       ClothingHeadHatSurgcapPurple: 2
       ClothingHeadHatMedSoft: 3 #WL-Changes: New clothing
+      TP14ClothingHeadMedicalBucket: 2 # Trieste Port 14
   - name: vending-machine-category-gloves
     icon: { entity: ClothingHandsGlovesLatex }
     startingInventory:

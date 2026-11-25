@@ -20,6 +20,7 @@
       ClothingUniformJumpsuitClassicScientist: 3 #WL-Changes: Эмо обновление 2
       ClothingUniformJumpskirtChemistScientist: 3 #WL-Changes: Эмо обновление 2
       ClothingUniformJumpskirtClassicScientist: 3 #WL-Changes: Эмо обновление 2
+      TP14ClothingUniformJumpskirtScience: 2 # Trieste Port 14
   - name: vending-machine-category-outerwear
     icon: { entity: ClothingOuterCoatRnd }
     startingInventory:
@@ -37,6 +38,7 @@
       ClothingHeadsetScience: 3
       ClothingMaskGas: 3
       ClothingNeckScarfStripedPurple: 3
+      TP14ClothingHeadScienceBucket: 2 # Trieste Port 14
     contrabandInventory:
       ToyFigurineResearchDirector: 1
       ClothingShoesSlippersScience: 3
