@@ -3,6 +3,9 @@ using Content.Shared.Administration.Managers;
 using Content.Shared.Ghost.Components;
 using Content.Shared.Hands.Components;
 using Content.Shared.Hands.EntitySystems;
+// Orion-Edit-Start (Stellar - interaction particles)
+using Content.Shared.Interaction;
+// Orion-Edit-End
 using Content.Shared.Popups;
 using Content.Shared.Verbs;
 using Content.Shared.Whitelist;
@@ -18,6 +21,18 @@ public sealed partial class ActivatableUISystem : EntitySystem
     [Dependency] private SharedPopupSystem _popup = default!;
     [Dependency] private SharedHandsSystem _hands = default!;
     [Dependency] private EntityWhitelistSystem _whitelist = default!;
+    // Orion-Edit-Start (Stellar - interaction particles)
+    [Dependency] private SharedInteractionSystem _interaction = default!;
+
+    // Begin Stellar - interaction particles
+    private void InteractUI(EntityUid user, Entity<ActivatableUIComponent> ui)
+    {
+        var interactionParticle = false;
+        InteractUI(user, ui, ref interactionParticle);
+        _interaction.DoContactInteraction(user, ui, null, true, interactionParticles: interactionParticle);
+    }
+    // End Stellar - interaction particles
+    // Orion-Edit-End
 
     private bool ShouldAddVerb<T>(Entity<ActivatableUIComponent> ent, GetVerbsEvent<T> args) where T : Verb
     {
@@ -42,7 +57,7 @@ public sealed partial class ActivatableUISystem : EntitySystem
                && RaiseCanOpenEventChecks(args.User, ent, silent: true); // silent to prevent popups or sounds when only looking at the verb
     }
 
-    private bool InteractUI(EntityUid user, Entity<ActivatableUIComponent> ent)
+    private bool InteractUI(EntityUid user, Entity<ActivatableUIComponent> ent, ref bool interactionParticle) // Stellar - interaction particles
     {
         if (ent.Comp.Key == null || !_ui.HasUi(ent, ent.Comp.Key))
             return false;
@@ -95,6 +110,8 @@ public sealed partial class ActivatableUISystem : EntitySystem
         //Let the component know a user opened it so it can do whatever it needs to do
         var aae = new AfterActivatableUIOpenEvent(user);
         RaiseLocalEvent(ent, aae);
+
+        interactionParticle = aae.InteractionParticle; // Stellar - interaction particles
 
         return true;
     }

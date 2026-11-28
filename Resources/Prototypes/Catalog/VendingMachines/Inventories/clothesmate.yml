@@ -101,6 +101,101 @@
       TP14TowelColorSilver: 2
       TP14TowelColorMime: 2
       TP14ClothingUniformJumpsuitAmnesiacsSailorUniform: 2
+      ClothingUniformJumpsuitbiker: 2
+      ClothingUniformJumpsuitRichard: 2
+      ClothingUniformVamp: 1
+      ADTClothingUniformJumpsuitBlackPants: 3
+      ADTClothingUniformJumpsuitDenimPants: 3
+      ClothingUniformJumpsuitPants: 3
+      ClothingUniformJumpsuitSuitSssp: 1
+      ClothingJumpsuitCivilianJuteDress: 5
+      ClothingJumpsuitDressTutu: 1
+      ClothingJumpsuitDress: 2
+      ClothingUniformJumpsuitmaidpink: 1
+      ClothingUniformJumpsuitmaidblue: 1
+      ClothingUniformJumpsuitmaidblack: 1
+      ADTClothingUniformJumpsuitBlueShirt: 3
+      ADTClothingUniformJumpsuitBlackShirt: 3
+      ADTClothingUniformJumpsuitWhiteShirt: 3
+      ADTClothingUniformJumpsuitPurpleShirt: 3
+      ADTClothingUniformJumpsuitRedPlaidShirt: 3
+      ADTClothingUniformJumpsuitRedShirt: 3
+      ADTClothingUniformJumpsuitTuxedoRed: 3
+      ADTClothingUniformJumpsuitOldGreySuit: 3
+      ADTClothingUniformJumpsuitOldBrownSuit: 3
+      ADTClothingUniformJumpsuitWhitePants: 3
+      ADTClothingUniformJumpsuitTuxedoHell: 3
+      ADTClothingUniformJumpsuitTuxedoWhite: 3
+      ADTClothingUniformJumpsuitTuxedo: 3
+      UniformSchoolgirlBlack: 1
+      UniformSchoolgirlRed: 1
+      ClothingUniformJumpsuitEnglishViolet: 2
+      UniformSchoolgirlGreen: 1
+      UniformSchoolgirlCyan: 1
+      UniformSchoolgirlBlue: 1
+      ClothingUniformJumpsuitEnglishBlue: 2
+      ClothingNeckCloakEnglishBlue: 2
+      ClothingNeckCloakTgmcwhiteCloak: 1
+      ADTClothingNeckDarkGreyCloak: 3
+      ClothingUniformJumpsuitEnglishRed: 2
+      ClothingNeckCloakEnglishRed: 2
+      ClothingNeckCloakEnglishViolet: 2
+      ClothingKimonoSky: 1
+      ClothingKimonoPurple: 1
+      ClothingKimonoPink: 1
+      ClothingJumpsuitDressRed: 2
+      ClothingJumpsuitDressBlack: 2
+      ClothingKimonoGreen: 1
+      ClothingKimonoBlue: 1
+      UniformSchoolgirlPurple: 1
+      UniformSchoolgirlPink: 1
+      UniformSchoolgirlOrange: 1
+      ClothingCostumeArcDress: 1
+      UniformSchoolgirlBlazerTan: 1
+      UniformSchoolgirlDusk: 1
+      ClothingNeckPonchoSmallWhite: 3 # Monolith
+      ClothingNeckAlexSpikedChoker: 3
+      ClothingUniformJumpsuitCasualSyndicate: 2 # Goobstation
+      ClothingUniformJumpsuitMercer: 1 # Goobstation
+      ClothingNeckCloakBlackCloak: 1
+      ADTClothingNeckGoldTie: 2
+      ClothingNeckFellForItAward: 1 # Goobstation
+      BeePack: 3 # Wormix
+      ADTMaskCoif: 2
+      ClothingUniformJumpsuitTurtleneckTactick: 2 # _CorvaxGoob
+      ClothingNeckPonchoArctic: 3 # Monolith
+      ClothingNeckPonchoSyndicate: 3 # Monolith
+      ClothingNeckCloakCOG: 3 # Monolith
+      ClothingNeckPonchoBlack: 3 # Monolith
+      ClothingNeckPonchoSmallPurple: 3 # Monolith
+      ClothingNeckPonchoSmallBlack: 3 # Monolith
+      ClothingNeckPonchoSmallPink: 3 # Monolith
+      ClothingNeckPonchoSmallRed: 3 # Monolith
+      ClothingUniformJumpsuitCamoB: 1
+      ClothingUniformJumpsuitCamo: 1
+      AgentUniformTwoSuit: 1
+      AgentUniformOneSuit: 1
+      ClothingUniformJumpsuitWorkerViF: 2
+      ClothingUniformJumpsuitVergil: 2
+      ADTClothingUniformJumpsuitFancyShirt: 3
+      ClothingUniformJumpsuitdirF: 2
+      ClothingUniformJumpsuitJeester: 2
+      ClothingUniformJumpsuitAlxLaiho: 2
+      ClothingUniformTShirtKhakiPants: 1
+      ClothingUniformJumpsuitNull: 2
+      ClothingUniformJumpsuitPsychologistCrimson: 2
+      ADTClothingNeckBlueTie: 2
+      # Wormix-Start (селекторы одежды)
+      UndeterminedClothingSwimshorts: 16
+      UndeterminedClothingSwimsuit: 16
+      UndeterminedClothingTowel: 16
+      UndeterminedClothingJumpsuit: 16
+      UndeterminedClothingShoes: 16
+      UndeterminedClothingFlatcap: 16
+      UndeterminedClothingSoftcap: 16
+      UndeterminedClothingCasualJumpsuit: 16
+      UndeterminedClothingGloves: 16
+      ClothingUniformJumpsuitExplorer: 2
       # Trieste-end
     contrabandInventory:
       ClothingUniformJumpsuitTacticool: 1
@@ -124,6 +219,18 @@
       ClothingUniformJumpskirtCasualPurple: 2
       ClothingUniformJumpskirtCasualRed: 2
       ClothingUniformJumpskirtCasualGreen: 2
+      ClothingUniformJumpskirtYukataYellow: 1
+      ClothingUniformJumpskirtKimonoMiku: 1
+      ClothingUniformJumpskirtYukataRed: 1
+      ClothingUniformJumpskirtYukataAquamarine: 1
+      ClothingUniformJumpskirtYukataBlack: 1
+      ClothingUniformJumpskirtDressOpenShoulder: 1 # Goobstation
+      ClothingUniformJumpskirtYukataViolet: 1
+      ClothingUniformJumpskirtYukataBlue: 1
+      ClothingUniformJumpskirtYukataOrange: 1
+      ClothingUniformJumpskirtYukataPink: 1
+      ClothingUniformJumpskirtYukataGreen: 1
+      ClothingUniformJumpskirtYukataLightblue: 1
     contrabandInventory:
       ClothingUniformJumpskirtTacticool: 1
   - name: vending-machine-category-outerwear # WL-Changes
@@ -132,6 +239,19 @@
       ClothingOuterTrenchcoatTan: 3 # WL-change: unarmored trenchcoats
       ClothingOuterTrenchcoatBlue: 3 # WL-change: unarmored trenchcoats
       ClothingOuterTrenchcoatKhaki: 3 # WL-change: unarmored trenchcoats
+      ClothingOuterCoatZeusJacket: 1 # Goobstation
+      ClothingOuterCoatSyndieCapArmored: 1
+      ClothingOuterCoatJacketJamrock: 3 # NF
+      ClothingOuterCoatBomberAerostatic: 3 # NF
+      ClothingOuterCoatJacketBiker: 3 # NF
+      ClothingOuterCoatBomberPunkRed: 3 # NF
+      ClothingOuterExplorerCoat: 2
+      ClothingOuterCoatJacketLettermanBlue: 3 # NF
+      ClothingOuterCoatJacketLettermanMagenta: 3 # NF
+      ClothingOuterCoatBomberPinkSleeves: 3 # NF
+      ClothingOuterCoatJacketLeather: 3 # NF
+      ClothingOuterCoatJacketLettermanRed: 3 # NF
+      ClothingOuterCoatJacketLettermanBrown: 3 # NF
   - name: vending-machine-category-footwear
     icon: { entity: ClothingShoesColorBlack }
     startingInventory:
@@ -144,6 +264,11 @@
       ClothingShoesColorOrange: 2
       ClothingShoesColorRed: 2
       ClothingShoesColorPurple: 2
+      ClothingShoesBootsBerrci: 5
+      ClothingSkirtEGovGrey: 2
+      ClothingShoesRealJordans: 1 # Wormix-Edit (Goobstation)
+      ClothingShoesClothwrap: 3 # NF
+      ClothingShoesSandals: 1 # Goobstation
   - name: vending-machine-category-headwear
     icon: { entity: ClothingHeadHatGreysoft }
     startingInventory:
@@ -169,6 +294,12 @@
       TP14ClothingHeadCivilianBucket: 2 # Trieste Port 14
       #ClothingHeadFishCap: 2 # WL-Changes: Clothing mates global change
       ClothingHeadRastaHat: 2
+      # Wormix-End
+      # DO NOT ADD MORE, USE UNIFORM DYING
+      ClothingHeadHatPropeller: 2
+      ClothingHeadEnglishHatBlue: 2
+      ClothingHeadEnglishHatRed: 2
+      ClothingHeadEnglishHatViolet: 2
       #ClothingHeadPropellerHat: 2 # WL-Changes: Clothing mates global change
     contrabandInventory:
       ClothingHeadHatSolidHeadband: 2

@@ -79,7 +79,8 @@ public sealed partial class ActivatableUISystem
         if (ent.Comp.RequiredItems != null)
             return;
 
-        args.Handled = InteractUI(args.User, ent);
+        var interactionParticle = false; // Stellar - interaction particles
+        args.Handled = InteractUI(args.User, ent, ref interactionParticle); // Stellar - interaction particles
     }
 
     [SubscribeLocalEvent]
@@ -94,7 +95,7 @@ public sealed partial class ActivatableUISystem
         if (ent.Comp.RequiredItems != null)
             return;
 
-        args.Handled = InteractUI(args.User, ent);
+        args.Handled = InteractUI(args.User, ent, ref args.InteractionParticle); // Stellar - interaction particles
     }
 
     [SubscribeLocalEvent]
@@ -112,7 +113,7 @@ public sealed partial class ActivatableUISystem
         if (_whitelist.IsWhitelistFail(ent.Comp.RequiredItems, args.Used))
             return;
 
-        args.Handled = InteractUI(args.User, ent);
+        args.Handled = InteractUI(args.User, ent, ref args.InteractionParticle); // Stellar - interaction particles
     }
 
     [SubscribeLocalEvent]

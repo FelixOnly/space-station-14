@@ -8,6 +8,7 @@
       ClothingBackpackSatchelChemistry: 1
       ClothingBackpackDuffelChemistry: 1
       ChemBag: 1
+      ClothingBeltMedical: 2
   - name: vending-machine-category-uniforms
     icon: { entity: ClothingUniformJumpsuitChemistry }
     startingInventory:

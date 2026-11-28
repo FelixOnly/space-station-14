@@ -8,11 +8,21 @@
       ClothingBackpackSatchelCargo: 3
       ClothingBackpackDuffelCargo: 3
       MailBag: 2
+      ClothingBackpackSatchelSalvage: 2
+      ClothingBackpackSalvage: 2
+      ClothingBackpackMessengerSalvage: 2
+      ClothingBackpackDuffelSalvage: 2
   - name: vending-machine-category-uniforms
     icon: { entity: ClothingUniformJumpsuitCargo }
     startingInventory:
       ClothingUniformJumpsuitCargo: 3
       ClothingUniformJumpskirtCargo: 3
+      ClothingUniformJumpsuitSalvageSpecialist: 3
+      ClothingUniformJumpsuitShaftMiner: 3
+      ClothingUniformMailCarrier: 2
+      ClothingUniformSkirtMailCarrier: 2
+      ClothingHeadMailCarrier: 2
+      ClothingBackpackMessengerMailman: 2
   - name: vending-machine-category-outerwear
     icon: { entity: ClothingOuterWinterCargo }
     startingInventory:
@@ -23,6 +33,7 @@
     startingInventory:
       ClothingShoesColorBlack: 3
       ClothingShoesBootsWinterCargo: 2
+      ClothingShoesBootsSalvage: 3
   - name: vending-machine-category-equipment
     icon: { entity: ClothingHeadHatCargosoft }
     startingInventory:
@@ -32,6 +43,7 @@
       ClothingHeadBandBrown: 3
       ClothingHeadsetCargo: 3
       ClothingNeckScarfStripedBrown: 3
+      ClothingHeadsetMining: 4
     contrabandInventory:
       ToyFigurineCargoTech: 1
       ToyFigurineSalvage: 1

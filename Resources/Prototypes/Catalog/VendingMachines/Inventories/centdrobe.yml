@@ -12,6 +12,21 @@
       TP14ClothingUniformJumpskirtOverseer: 2 # Trieste Port 14
       TP14ClothingUniformFormalJumpskirtOverseer: 2 # Trieste Port 14
       TP14ClothingUniformHighVisJumpskirtOverseer: 2 # Trieste Port 14
+      ClothingBackpackCaptain: 1
+      ClothingUniformJumpskirtCapFormalDress: 1
+      ClothingUniformJumpskirtCaptain: 1
+      ClothingBeltWhiteSheath: 1
+      ClothingBackpackDuffelCaptain: 1
+      ClothingBackpackSatchelCaptain: 1
+      ClothingBeltSheriffSheath: 1
+      ClothingUniformJumpskirtCentcomPencilSkirt: 3
+      ClothingUniformJumpsuitGoldenLiaison: 2
+      ClothingUniformJumpsuitCommandCaptain: 1
+      ClothingUniformJumpsuitCaptain: 1
+      ClothingUniformJumpsuitSheriff: 1
+      ClothingUniformJumpskirtWhiteCaptain: 1
+      ClothingUniformJumpsuitCapFormal: 1
+      ClothingUniformJumpsuitWhiteCaptain: 1
   - name: vending-machine-category-outerwear
     icon: { entity: ClothingOuterWinterCentcom }
     startingInventory:
@@ -19,6 +34,21 @@
       ClothingOuterCoatExpensive: 1
       ClothingNeckScarfStripedCentcom: 3
       ClothingNeckCloakCentcom: 3
+      ClothingNeckCloakCapFormal: 1
+      ClothingNeckCloakGoldenCentComm: 2
+      ClothingNeckCloakCentComPoncho: 3
+      ClothingNeckCaptainWide: 1
+      ClothingNeckCloakCap: 1
+      ClothingOuterWinterCap: 1
+      ClothingNeckMantleEpaulettes: 1
+      ClothingOuterArmoredJacketCentralCommand: 2
+      ClothingNeckWhiteMantleCaptain: 1
+      ClothingOuterArmorCaptainCarapace: 1
+      ClothingNeckCloakRoyalCaptain: 1
+      ClothingNeckCloakHighCommandCape: 2
+      ClothingNeckCloakHighCommand: 3
+      ClothingNeckMantleCap: 1
+      ClothingNeckCloakSyndicateAdmiral: 1
   - name: vending-machine-category-footwear
     icon: { entity: ClothingShoesBootsJack }
     startingInventory:
@@ -36,6 +66,19 @@
       TP14PlushieLizardJobOverseer: 1 # Trieste Port 14
       ClothingMaskGasCentcom: 3
       ClothingHeadsetCentCom: 3
+      ClothingEyesGlassesGarGiga: 1
+      ClothingHandsGlovesCaptain: 1
+      ClothingHeadsetAltCommand: 1
+      ClothingEyesGlassesCommand: 1
+      ClothingHandsGlovesCaptainWhite: 1
+      ClothingHeadHatCapcapWhite: 1
+      ClothingHeadHatCapcapSheriff: 1
+      ClothingHeadHatGoldCentcom: 2
+      ClothingHeadHatCaptain: 1
+      ClothingHeadHatBeretCaptainWhite: 1
+      ClothingHandsGlovesSheriff: 1
+      ClothingHeadHatCapcap: 1
+      ClothingHeadHatBeretSheriff: 1
     contrabandInventory:
       ToyFigurineCaptain: 1
       ToyFigurineHeadOfPersonnel: 1

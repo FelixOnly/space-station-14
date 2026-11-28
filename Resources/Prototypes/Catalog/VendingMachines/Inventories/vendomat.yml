@@ -17,6 +17,7 @@
       RepairSpray: 1
       SkinPatch: 2
       SteelMesh: 2
+      ClothingMaskGasSyndicate: 1
       # WL-Changes-end
     contrabandInventory:
       ProximitySensor: 1

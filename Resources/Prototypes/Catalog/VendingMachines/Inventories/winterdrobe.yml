@@ -43,6 +43,16 @@
       ClothingUniformJumpsuitTurtleneckWhiteBlackSleeveless: 2
       ClothingUniformJumpsuitTurtleneckWhiteSleeveless: 2
       ClothingUniformJumpskirtTurtleneckWhiteSleeveless: 2
+      #Wormix-Start
+      UndeterminedClothingScarf: 8
+      UndeterminedClothingScarfLong: 8
+      UndeterminedClothingFacescarf: 8
+      UndeterminedClothingTurtleneck: 8
+      UndeterminedClothingTurtleneckSkirt: 8
+      UndeterminedClothingWinterCoat: 8
+      UndeterminedClothingBeanie: 8
+      UndeterminedClothingBucket: 8
+      UndeterminedClothingWinterBoots: 8
       # WL-Turtleneck-end
   - name: vending-machine-category-scarves
     icon: { entity: ClothingNeckScarfStripedRed }
@@ -65,6 +75,11 @@
       ClothingNeckScarfStripedLightBlue: 3
       ClothingNeckScarfStripedOrange: 3
       ClothingNeckScarfStripedPurple: 3
+      ClothingNeckScarfStripedCentcom: 3
+      ClothingOuterCoatSpaceAsshole: 1
+      ClothingOuterDavidsJacket: 1
+      ClothingOuterDavidsJacketValid: 1
+      ClothingOuterWinterCosmic: 1
     emaggedInventory:
       ClothingNeckScarfStripedSyndieGreen: 3
       ClothingNeckScarfStripedSyndieRed: 3
@@ -84,6 +99,11 @@
       # WL-change-start: wardrobe refresh
       ClothingOuterBomberBlue: 3
       ClothingOuterBomberLeather: 3
+      # Wormix-Edit-Start (Goobstation parity)
+      ClothingOuterCoatGentle: 3
+      ClothingOuterCoatJensen: 3
+      ClothingOuterCoatTrench: 4
+      ClothingHeadHatUshanka: 3
       # WL-change-end
   - name: vending-machine-category-footwear
     icon: { entity: ClothingShoesBootsWinter }

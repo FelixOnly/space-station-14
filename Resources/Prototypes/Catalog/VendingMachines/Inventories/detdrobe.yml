@@ -6,6 +6,10 @@
     startingInventory:
       ClothingUniformJumpsuitClassicWhiteShirtBlackPants: 2 # WL-change: wardrobe refresh
       ClothingUniformJumpsuitClassicWhiteShirtDarkPants: 2 # WL-change: wardrobe refresh
+      ClothingUniformJumpskirtDetectiveGrey: 2
+      ClothingUniformJumpskirtDetective: 2
+      ClothingUniformJumpsuitDetectiveGrey: 2
+      ClothingUniformJumpsuitDetective: 2
   - name: vending-machine-category-outerwear
     icon: { entity: ClothingOuterTrenchcoatArmoredDarkDetective }
     startingInventory:
@@ -19,6 +23,8 @@
       ClothingOuterBlazerArmoredLightDetective: 1 # WL-change: wardrobe refresh
       ClothingOuterBlazerArmoredNoirDetective: 1 # WL-change: wardrobe refresh
       ClothingOuterVestDetective: 2
+      ClothingOuterCoatDetectiveLoadout: 1
+      ClothingOuterCoatDetectiveLoadoutGrey: 1
   - name: vending-machine-category-headwear
     icon: { entity: ClothingHeadHatFedoraBrown }
     startingInventory:
