@@ -15,9 +15,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- CaptainJobTrinkets
+  - Underwear
   - Glasses # WL-Changes: Eyes add
+  - Socks
   - WLNeck # WL-Changes: Neck add
+  - Wrists
   - GroupSpeciesBreathTool
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
@@ -38,9 +42,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   - WLNeck # WL-Changes: Neck add
+  - Underwear
   - WLHoPGlasses # WL-Changes: Glasses add
+  - Socks
   - GroupSpeciesBreathTool
+  - Wrists
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
 
@@ -73,9 +81,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- PassengerJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - GroupSpeciesBreathTool
+  - Wrists
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
 
@@ -94,9 +106,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   - WLNeck # WL-Changes: Neck add
+  - Underwear
   - BartenderJobTrinkets
+  - Socks
   - GroupSpeciesBreathTool
+  - Wrists
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
 
@@ -112,9 +128,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- ServiceWorkerJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - GroupSpeciesBreathTool
+  - Wrists
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
 
@@ -133,9 +153,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- ChefJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - GroupSpeciesBreathTool
+  - Wrists
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
 
@@ -152,9 +176,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- LibrarianJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - GroupSpeciesBreathTool
+  - Wrists
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
 
@@ -171,9 +199,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- LawyerJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - WLLawyerGlasses # WL-Changes: Glasses add
+  - Wrists
   - GroupSpeciesBreathTool
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
@@ -197,9 +229,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- ChaplainJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - GroupSpeciesBreathTool
+  - Wrists
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
 
@@ -218,9 +254,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   - WLNeck # WL-Changes: Neck add
+  - Underwear
   - JanitorJobTrinkets
+  - Socks
   - GroupSpeciesBreathTool
+  - Wrists
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
 
@@ -238,9 +278,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- BotanistJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - GroupSpeciesBreathTool
+  - Wrists
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
 
@@ -260,9 +304,13 @@
   - AssistiveItems
   - SurvivalClown
   - Trinkets
+  - Undershirt
   - WLNeck # WL-Changes: Neck add
+  - Underwear
   - ClownJobTrinkets
+  - Socks
   - WormixSponsorGroup # Wormix: ported from Goobstation
+  - Wrists
   - WormixAnimals # Wormix: ported from Goobstation
 
 - type: roleLoadout
@@ -282,9 +330,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- MimeJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - WormixSponsorGroup # Wormix: ported from Goobstation
+  - Wrists
   - WormixAnimals # Wormix: ported from Goobstation
 
 - type: roleLoadout
@@ -302,9 +354,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- MusicianJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   #WL-Changes: remove duplicate loadout group - Instruments
+  - Wrists
   - GroupSpeciesBreathTool
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
@@ -326,9 +382,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- QuartermasterJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - WLQMGlasses # WL-Changes: Glasses add
+  - Wrists
   - GroupSpeciesBreathTool
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
@@ -349,9 +409,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- CargoTechnicianJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - GroupSpeciesBreathTool
+  - Wrists
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
 
@@ -370,9 +434,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- SalvageSpecialistJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - GroupSpeciesBreathTool
+  - Wrists
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
 
@@ -392,9 +460,13 @@
   - AssistiveItems
   - SurvivalExtended
   - Trinkets
+  - Undershirt
   #- ChiefEngineerJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - WLCEGlasses # WL-Changes: Glasses add
+  - Wrists
   - Glasses # WL-Changes: Eyes add
   - GroupSpeciesBreathTool
   - WormixSponsorGroup # Wormix: ported from Goobstation
@@ -411,9 +483,13 @@
   - AssistiveItems
   - SurvivalExtended
   - Trinkets
+  - Undershirt
   #- TechnicalAssistantJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - Glasses # WL-Changes: Eyes add
+  - Wrists
   - GroupSpeciesBreathTool
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
@@ -433,9 +509,13 @@
   - AssistiveItems
   - SurvivalExtended
   - Trinkets
+  - Undershirt
   #- StationEngineerJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - Glasses # WL-Changes: Eyes add
+  - Wrists
   - GroupSpeciesBreathTool
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
@@ -454,9 +534,13 @@
   - AssistiveItems
   - SurvivalExtended
   - Trinkets
+  - Undershirt
   - Glasses # WL-Changes: Eyes add
+  - Underwear
   #- AtmosphericTechnicianJobTrinkets
+  - Socks
   - WLNeck # WL-Changes: Neck add
+  - Wrists
   - GroupSpeciesBreathTool
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
@@ -479,9 +563,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- ResearchDirectorJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - WLRDGlasses # WL-Changes: Glasses add
+  - Wrists
   - GroupSpeciesBreathTool
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
@@ -504,9 +592,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- ScientistJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - GroupSpeciesBreathTool
+  - Wrists
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
 
@@ -522,9 +614,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- ResearchAssistantJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - GroupSpeciesBreathTool
+  - Wrists
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
 
@@ -545,9 +641,13 @@
   - AssistiveItems
   - SurvivalSecurity
   - Trinkets
+  - Undershirt
   - WLNeck # WL-Changes: Neck add
+  - Underwear
   - HOSBadges # WL-Changes
+  - Socks
   - WLHOSGlasses # WL-Changes: Glasses add
+  - Wrists
   - Glasses # WL-Changes: Eyes add
   - HeadofSecurityJobTrinkets
   - GroupSpeciesBreathToolSecurity
@@ -568,9 +668,13 @@
   - AssistiveItems
   - SurvivalSecurity
   - Trinkets
+  - Undershirt
   - WLNeck # WL-Changes: Neck add
+  - Underwear
   - WardenBadges # WL-Changes
+  - Socks
   - WardenJobTrinkets
+  - Wrists
   - GroupSpeciesBreathToolSecurity
   - Glasses # WL-Changes: Eyes add
   - WormixSponsorGroup # Wormix: ported from Goobstation
@@ -592,9 +696,13 @@
   - AssistiveItems
   - SurvivalSecurity
   - Trinkets
+  - Undershirt
   - WLNeck # WL-Changes: Neck add
+  - Underwear
   - OfficerBadges # WL-Changes
+  - Socks
   - SecurityJobTrinkets
+  - Wrists
   - GroupSpeciesBreathToolSecurity
   - Glasses # WL-Changes: Eyes add
   - WormixSponsorGroup # Wormix: ported from Goobstation
@@ -614,9 +722,13 @@
   - AssistiveItems
   - SurvivalSecurity
   - Trinkets
+  - Undershirt
   - WLNeck # WL-Changes: Neck add
+  - Underwear
   - DetectiveBadges # WL-Changes
+  - Socks
   - DetectiveJobTrinkets
+  - Wrists
   - GroupSpeciesBreathToolSecurity
   - PhotoGroup # WL-Changes: Photo to lodauts
   - Glasses # WL-Changes: Eyes add
@@ -633,9 +745,13 @@
   - AssistiveItems
   - SurvivalSecurity
   - Trinkets
+  - Undershirt
   #- SecurityCadetJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - CadetBadges # WL-Changes
+  - Wrists
   - GroupSpeciesBreathToolSecurity
   - Glasses # WL-Changes: Eyes add
   - WormixSponsorGroup # Wormix: ported from Goobstation
@@ -656,9 +772,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- ReporterJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - GroupSpeciesBreathTool
+  - Wrists
   - PhotoGroup # WL-Changes: Photo to lodauts
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
@@ -675,9 +795,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- PsychologistJobTrinkets
+  - Underwear
   - WLNeck # WL-Changes: Neck add
+  - Socks
   - GroupSpeciesBreathTool
+  - Wrists
   - WormixSponsorGroup # Wormix: ported from Goobstation
   - WormixAnimals # Wormix: ported from Goobstation
 
@@ -694,9 +818,13 @@
   - AssistiveItems
   - Survival
   - Trinkets
+  - Undershirt
   #- TramDriverJobTrinkets
+  - Underwear
   - GroupSpeciesBreathTool
+  - Socks
   - WormixSponsorGroup # Wormix: ported from Goobstation
+  - Wrists
   - WormixAnimals # Wormix: ported from Goobstation
 
 # These loadouts are used for non-crew spawns, like off-station antags and event mobs
