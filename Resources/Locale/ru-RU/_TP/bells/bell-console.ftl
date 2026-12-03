@@ -9,3 +9,5 @@ bell-console-status-liftoff  = [ ЗАПУСК ]
 bell-console-location-unknown = н/д
 
 bell-type-diving            = Водолазный колокол
+bell-type-diving-sweetwater = Глубины
+bell-type-diving-trieste    = Платформа

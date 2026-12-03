@@ -10,12 +10,12 @@ using System.Numerics;
 
 namespace Content.Server._Arcane.Leash;
 
-public sealed class LeashSystem : SharedLeashSystem
+public sealed partial class LeashSystem : SharedLeashSystem
 {
-    [Dependency] private readonly SharedJointSystem _jointSystem = default!;
-    [Dependency] private readonly SharedHandsSystem _handsSystem = default!;
-    [Dependency] private readonly SharedTransformSystem _transform = default!;
-    [Dependency] private readonly SharedPopupSystem _popupSystem = default!;
+    [Dependency] private SharedJointSystem _jointSystem = default!;
+    [Dependency] private SharedHandsSystem _handsSystem = default!;
+    [Dependency] private SharedTransformSystem _transform = default!;
+    [Dependency] private SharedPopupSystem _popupSystem = default!;
 
     public override void Initialize()
     {
@@ -95,11 +95,9 @@ public sealed class LeashSystem : SharedLeashSystem
     /// </summary>
     private void CheckTeleportOrDistance(EntityUid leashUid, LeashComponent leash, EntityUid targetUid, ref MoveEvent args)
     {
-        if (!TryComp<TransformComponent>(leashUid, out var leashXform) ||
-            !TryComp<TransformComponent>(targetUid, out var targetXform))
-        {
-            return;
-        }
+        // TransformComponent always exists on alive entities; RA0030 requires the non-generic accessor
+        var leashXform = Transform(leashUid);
+        var targetXform = Transform(targetUid);
 
         // Check for map ID match
         if (leashXform.MapID != targetXform.MapID)

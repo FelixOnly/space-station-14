@@ -3,9 +3,9 @@ using Robust.Client.Graphics;
 
 namespace Content.Client._Arcane.Leash;
 
-public sealed class LeashSystem : SharedLeashSystem
+public sealed partial class LeashSystem : SharedLeashSystem
 {
-    [Dependency] private readonly IOverlayManager _overlayManager = default!;
+    [Dependency] private IOverlayManager _overlayManager = default!;
 
     private LeashOverlay? _overlay;
 

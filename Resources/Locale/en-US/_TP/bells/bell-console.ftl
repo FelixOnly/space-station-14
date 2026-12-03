@@ -9,3 +9,5 @@ bell-console-status-liftoff  = [ STARTING ]
 bell-console-location-unknown = N/A
 
 bell-type-diving            = Diving Bell
+bell-type-diving-sweetwater = Sweetwater Port
+bell-type-diving-trieste    = Trieste Port

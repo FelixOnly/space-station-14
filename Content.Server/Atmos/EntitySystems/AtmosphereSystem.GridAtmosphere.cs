@@ -271,7 +271,19 @@ public sealed partial class AtmosphereSystem
     private void ShuntTileVolume(TileAtmosphere tile)
     {
         DebugTools.AssertNotNull(tile.Air);
-        DebugTools.Assert(tile.Air?.Immutable == false);
+
+        // Orion-Edit-Start
+        // Immutable mixtures (map atmosphere / space) have nothing to shunt; just clear the tile.
+        if (tile.Air!.Immutable)
+        {
+            tile.Air = null;
+            tile.AirArchived = null;
+            tile.ArchivedCycle = 0;
+            tile.LastShare = 0f;
+            tile.Hotspot = new Hotspot();
+            return;
+        }
+        // Orion-Edit-End
 
         var count = 0;
         foreach (var adj in tile.AdjacentTiles)
