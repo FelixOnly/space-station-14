@@ -403,6 +403,7 @@ namespace Content.Server.Database
         public string Country { get; set; } = null!; // WL-Records
         public int Age { get; set; }
         public int Height { get; set; } // WL-Height
+        public float? HeightScale { get; set; } // EE edit - height
         public string Sex { get; set; } = null!;
         public string? Voice { get; set; } = null!; // If null, the voice gets defaulted to the sex associated value
         public string Gender { get; set; } = null!;

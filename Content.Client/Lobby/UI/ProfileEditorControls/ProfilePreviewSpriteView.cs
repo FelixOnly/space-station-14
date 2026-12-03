@@ -1,3 +1,4 @@
+using System.Numerics;
 using Content.Shared.Preferences;
 using Content.Client._WL.Body;
 using Content.Shared.Roles;
@@ -69,6 +70,22 @@ public sealed partial class ProfilePreviewSpriteView : SpriteView
         base.ExitedTree();
         ClearPreview();
     }
+
+    // WL-changes-Start
+    // Width scaling of the preview dummy must not grow the control's desired width,
+    // otherwise the preview pushes the profile editor UI sideways. Headroom covers SpeciesPrototype.MaxWidthScale (1.15).
+    private const float MaxWidthHeadroom = 1.2f;
+
+    protected override Vector2 MeasureOverride(Vector2 availableSize)
+    {
+        var size = base.MeasureOverride(availableSize);
+
+        if (Sprite is { } sprite && sprite.Scale.X > 0)
+            size = new Vector2(size.X / sprite.Scale.X * MaxWidthHeadroom, size.Y);
+
+        return size;
+    }
+    // WL-changes-End
 
     // WL-changes-Start
     protected override void Draw(IRenderHandle renderHandle)

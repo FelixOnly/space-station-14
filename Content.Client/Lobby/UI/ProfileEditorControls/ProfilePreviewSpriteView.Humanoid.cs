@@ -2,6 +2,7 @@ using System.Linq;
 using Content.Shared.Body;
 using Content.Shared.Clothing;
 using Content.Shared.GameTicking;
+using Content.Shared.Humanoid;
 using Content.Shared.Inventory;
 using Content.Shared.Preferences;
 using Content.Shared.Preferences.Loadouts;
@@ -25,6 +26,11 @@ public sealed partial class ProfilePreviewSpriteView
             return;
 
         EntMan.System<SharedVisualBodySystem>().ApplyProfileTo(PreviewDummy, humanoid);
+
+        // EE edit - height
+        Entity<HumanoidProfileComponent?> profileDummy = new(PreviewDummy, null);
+        EntMan.EnsureComponent(ref profileDummy);
+        EntMan.System<HumanoidProfileSystem>().ApplyProfileTo(profileDummy, humanoid);
     }
 
     /// <summary>
@@ -50,6 +56,11 @@ public sealed partial class ProfilePreviewSpriteView
             var dummy = _prototypeManager.Index(humanoid.Species).DollPrototype;
             PreviewDummy = EntMan.SpawnEntity(dummy, MapCoordinates.Nullspace);
             EntMan.System<SharedVisualBodySystem>().ApplyProfileTo(PreviewDummy, humanoid);
+
+            // EE edit - height
+            Entity<HumanoidProfileComponent?> profileDummy = new(PreviewDummy, null);
+            EntMan.EnsureComponent(ref profileDummy);
+            EntMan.System<HumanoidProfileSystem>().ApplyProfileTo(profileDummy, humanoid);
         }
         else
         {

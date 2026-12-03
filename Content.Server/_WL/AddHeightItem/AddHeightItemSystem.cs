@@ -28,7 +28,7 @@ public sealed partial class AddHeightItemSystem : EntitySystem
         if (!_proto.TryIndex(humanoid.Species, out var speciesProto))
             return;
 
-        if (speciesProto.MaxItemHeight >= humanoid.Height)
+        if (speciesProto.MaxItemHeight >= speciesProto.AverageHeight * humanoid.Height) // EE edit - height
         {
             var item = EnsureComp<ItemComponent>(uid);
             _item.SetSize(uid, _ginormousSize, item);

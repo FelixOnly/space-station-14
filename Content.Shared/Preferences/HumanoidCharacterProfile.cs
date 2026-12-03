@@ -39,7 +39,7 @@ namespace Content.Shared.Preferences
     /// </summary>
     [DataDefinition]
     [Serializable, NetSerializable]
-    public sealed partial class HumanoidCharacterProfile
+    public sealed partial class HumanoidCharacterProfile : ISerializationHooks
     {
         public static readonly ProtoId<SpeciesPrototype> DefaultSpecies = "Human";
         public static readonly ProtoId<EmoteSoundsPrototype> DefaultVoice = "MaleHuman";
@@ -57,6 +57,9 @@ namespace Content.Shared.Preferences
         [DataField]
         private Dictionary<string, bool> _jobUnblockings = new();
         //WL-Changes-end
+
+        // EE edit - height
+        public const float LegacyHeightBase = 165f; // legacy WL height was stored in cm
 
         /// <summary>
         /// Job preferences for initial spawn.
@@ -187,7 +190,7 @@ namespace Content.Shared.Preferences
             string customSpeciesName, // Starlight
             string TTS_voice, // Corvax-TTS
             int age,
-            int height,
+            float height,
             Sex sex,
             ProtoId<EmoteSoundsPrototype> voice,
             Gender gender,
@@ -314,6 +317,10 @@ namespace Content.Shared.Preferences
             BarkMinDelay = other.BarkMinDelay;
             BarkMaxDelay = other.BarkMaxDelay;
             // WL-Changes-End
+
+            // EE edit - height-Start
+            Width = other.Width;
+            // EE edit - height-End
         }
 
         /// <summary>
@@ -444,14 +451,23 @@ namespace Content.Shared.Preferences
         }
 
         // WL-Changes: Height start
-        public static int RandomHeight(SpeciesPrototype species)
+        public static float RandomHeight(SpeciesPrototype species)
         {
             var random = IoCManager.Resolve<IRobustRandom>();
 
-            var height = random.Next(species.MinHeight, species.MaxHeight);
+            var height = random.NextFloat(species.MinHeightScale, species.MaxHeightScale);
             return height;
         }
         // WL-Changes: Height end
+
+        // EE edit - height
+        public static float RandomWidth(SpeciesPrototype species)
+        {
+            var random = IoCManager.Resolve<IRobustRandom>();
+
+            var width = random.NextFloat(species.MinWidthScale, species.MaxWidthScale);
+            return width;
+        }
 
         /// <summary>
         /// Picks a random name using species and gender.
@@ -565,6 +581,7 @@ namespace Content.Shared.Preferences
             profile.Name = (randomizeCfg & RandomizeCfg.Name) != 0 ? RandomName(speciesProto, profile.Gender) : baseProfile.Name;
             profile.Age = (randomizeCfg & RandomizeCfg.Age) != 0 ? RandomAge(speciesProto) : baseProfile.Age;
             profile.Height = (randomizeCfg & RandomizeCfg.Age) != 0 ? RandomHeight(speciesProto) : baseProfile.Height; //WL-Changes: Height
+            profile.Width = (randomizeCfg & RandomizeCfg.Age) != 0 ? RandomWidth(speciesProto) : baseProfile.Width; // EE edit - height
             profile.TTSVoice = (randomizeCfg & RandomizeCfg.Age) != 0 ? RandomTTS() : baseProfile.TTSVoice; // Corvax-TTS; WL-changes
 
             profile.Appearance = HumanoidCharacterAppearance.Random(speciesProto, profile.Sex, randomizeCfg, baseProfile.Appearance);
@@ -611,7 +628,14 @@ namespace Content.Shared.Preferences
         [DataField]
         public string Country { get; set; } = string.Empty;
 
-        [DataField("height")] public int Height { get; private set; } = 165; // WL-Height
+        // EE edit - height-Start
+        // Goobstation: port EE height/width sliders
+        [DataField]
+        public float Height { get; private set; } = 1f;
+
+        [DataField]
+        public float Width { get; private set; } = 1f;
+        // EE edit - height-End
         public IReadOnlyDictionary<string, string> JobSubnames => _jobSubnames; //WL-changes
         public IReadOnlyDictionary<string, bool> JobUnblockings => _jobUnblockings;
 
@@ -684,12 +708,21 @@ namespace Content.Shared.Preferences
             return new(this) { Age = age };
         }
 
-        // WL-Height-Start
-        public HumanoidCharacterProfile WithHeight(int height)
+        // EE edit - height-Start
+        public HumanoidCharacterProfile WithHeight(float height)
         {
-            return new(this) { Height = height };
+            var cloned = (HumanoidCharacterProfile) MemberwiseClone();
+            cloned.Height = height;
+            return cloned;
         }
-        // WL-Height-End
+
+        public HumanoidCharacterProfile WithWidth(float width)
+        {
+            var cloned = (HumanoidCharacterProfile) MemberwiseClone();
+            cloned.Width = width;
+            return cloned;
+        }
+        // EE edit - height-End
 
         public HumanoidCharacterProfile WithSex(Sex sex)
         {
@@ -1004,6 +1037,7 @@ namespace Content.Shared.Preferences
 
             // WL-Changes-start
             if (Height != other.Height) return false;
+            if (Width != other.Width) return false; // EE edit - height
             if (OocText != other.OocText) return false;
             if (ERPStatus != other.ERPStatus) return false; // Wormix-ERPStatus
             if (FlavorText != other.FlavorText) return false;
@@ -1089,7 +1123,8 @@ namespace Content.Shared.Preferences
                 voice = speciesPrototype.DefaultSoundsBySex[(int)sex];
 
             // ensure the species can be that sex and their age fits the founds
-            var height = Math.Clamp(Height, speciesPrototype.MinHeight, speciesPrototype.MaxHeight); // WL-Height
+            var height = Math.Clamp(Height, speciesPrototype.MinHeightScale, speciesPrototype.MaxHeightScale); // WL-Height
+            var width = Math.Clamp(Width, speciesPrototype.MinWidthScale, speciesPrototype.MaxWidthScale); // EE edit - height
 
             if (!speciesPrototype.Sexes.Contains(sex))
                 sex = speciesPrototype.Sexes[0];
@@ -1320,6 +1355,7 @@ namespace Content.Shared.Preferences
             Country = country; // WL-Records
             Age = age;
             Height = height; // WL-Height
+            Width = width; // EE edit - height
             Sex = sex;
             Voice = voice;
             Gender = gender;
@@ -1505,6 +1541,7 @@ namespace Content.Shared.Preferences
             hashCode.Add(_jobSubnames);
             hashCode.Add(_jobUnblockings);
             hashCode.Add(Height);
+            hashCode.Add(Width); // EE edit - height
             hashCode.Add(OocText);
             hashCode.Add(MedicalRecord);
             hashCode.Add(SecurityRecord);
@@ -1602,6 +1639,9 @@ namespace Content.Shared.Preferences
             HumanoidCharacterProfile profile;
             if (root["version"].Equals(new YamlScalarNode("1")))
             {
+                // EE edit - height: V1 exports share the same nested layout between legacy WL and
+                // Goobstation/Wormix-Station-14 files (nested profile node); the V1 DTO reads both
+                // and converts old-format appearance plus legacy cm height.
                 var export = serialization.Read<HumanoidProfileExportV1>(root.ToDataNode(), notNullableOverride: true);
                 profile = export.ToV2().Profile;
             }
@@ -1631,6 +1671,13 @@ namespace Content.Shared.Preferences
             profile.EnsureValid(session, collection!, sponsorPrototypes);
             // Corvax-Sponsors-End
             return profile;
+        }
+
+        // EE edit - height
+        void ISerializationHooks.AfterDeserialization()
+        {
+            if (Height > 10f)
+                Height = Height / LegacyHeightBase;
         }
     }
 }

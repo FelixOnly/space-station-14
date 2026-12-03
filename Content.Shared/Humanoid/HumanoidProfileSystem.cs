@@ -1,5 +1,6 @@
 using System.Numerics;
 using Content.Shared.Corvax.TTS;
+using Content.Shared._EinsteinEngines.HeightAdjust; // EE edit - height
 using Content.Shared._WL.Barks; // WL-Changes
 using Content.Shared.Examine;
 using Content.Shared.Humanoid.Prototypes;
@@ -15,6 +16,7 @@ public sealed partial class HumanoidProfileSystem : EntitySystem
 {
     [Dependency] private GrammarSystem _grammar = default!;
     [Dependency] private SharedScaleVisualsSystem _scale = default!; // WL-Changes
+    [Dependency] private HeightAdjustSystem _heightAdjust = default!; // EE edit - height
 
     // Corvax-TTS-Start
     public const string DefaultVoice = "Garithos";
@@ -25,10 +27,6 @@ public sealed partial class HumanoidProfileSystem : EntitySystem
         {Sex.Unsexed, "Myron"},
     };
     // Corvax-TTS-End
-    // WL-Height-Start
-    public const float MaxHeightScale = 100f;
-    public const float MinHeightScale = 0.1f;
-    // WL-Height-End
 
     public override void Initialize()
     {
@@ -68,10 +66,12 @@ public sealed partial class HumanoidProfileSystem : EntitySystem
         ent.Comp.BrainSource = profile.BrainSource;
         // WL-Changes-End
         // Corvax-TTS-end
-        //Wl-Changes: Height start
+        // EE edit - height-Start
+        // Goobstation: port EE height/width sliders
         ent.Comp.Height = profile.Height;
-        ApplyHeight(ent);
-        //Wl-Changes: Height end
+        ent.Comp.Width = profile.Width;
+        ApplyScale(ent);
+        // EE edit - height-End
         Dirty(ent);
 
         var voiceChanged = new VoiceChangedEvent(ent.Comp.Voice, profile.Voice);
@@ -83,6 +83,60 @@ public sealed partial class HumanoidProfileSystem : EntitySystem
         }
     }
 
+    // EE edit - height-Start
+    public void ApplyScale(Entity<HumanoidProfileComponent?> ent)
+    {
+        if (!Resolve(ent, ref ent.Comp) || !ProtoMan.TryIndex(ent.Comp.Species, out var species))
+            return;
+
+        ent.Comp.Height = Math.Clamp(ent.Comp.Height, species.MinHeightScale, species.MaxHeightScale);
+        ent.Comp.Width = Math.Clamp(ent.Comp.Width, species.MinWidthScale, species.MaxWidthScale);
+        _scale.SetSpriteScale(ent, new Vector2(ent.Comp.Width, ent.Comp.Height));
+        _heightAdjust.SetScale(ent, new Vector2(ent.Comp.Width, ent.Comp.Height));
+        Dirty(ent);
+    }
+
+    public void SetHeight(Entity<HumanoidProfileComponent?> ent, float height)
+    {
+        if (!Resolve(ent, ref ent.Comp))
+            return;
+
+        ent.Comp.Height = height;
+        ApplyScale(ent);
+    }
+
+    /// <summary>
+    ///     Admin API: sets height in centimeters, consistent with the profile editor labels.
+    /// </summary>
+    public void SetHeightCm(Entity<HumanoidProfileComponent?> ent, float cm)
+    {
+        if (!Resolve(ent, ref ent.Comp) || !ProtoMan.TryIndex(ent.Comp.Species, out var species))
+            return;
+
+        SetHeight(ent, cm / species.AverageHeight);
+    }
+
+    public void SetWidth(Entity<HumanoidProfileComponent?> ent, float width)
+    {
+        if (!Resolve(ent, ref ent.Comp))
+            return;
+
+        ent.Comp.Width = width;
+        ApplyScale(ent);
+    }
+
+    /// <summary>
+    ///     Admin API: sets width in centimeters, consistent with the profile editor labels.
+    /// </summary>
+    public void SetWidthCm(Entity<HumanoidProfileComponent?> ent, float cm)
+    {
+        if (!Resolve(ent, ref ent.Comp) || !ProtoMan.TryIndex(ent.Comp.Species, out var species))
+            return;
+
+        SetWidth(ent, cm / species.AverageWidth);
+    }
+    // EE edit - height-End
+
     private void OnExamined(Entity<HumanoidProfileComponent> ent, ref ExaminedEvent args)
     {
         if (!ent.Comp.Examinable)
@@ -91,31 +145,15 @@ public sealed partial class HumanoidProfileSystem : EntitySystem
         var identity = Identity.Entity(ent, EntityManager);
         var species = GetSpeciesRepresentation(ent.Comp.Species, ent.Comp.CustomSpecieName).ToLower(); // Starlight edit
         var age = GetAgeRepresentation(ent.Comp.Species, ent.Comp.Age);
-        var height = GetHeightRepresentation(ent.Comp.Height); // WL-Height
+        // EE edit - height-Start
+        // Goobstation: port EE height/width sliders
+        var height = ProtoMan.TryIndex(ent.Comp.Species, out var speciesProto)
+            ? GetHeightRepresentation((int) MathF.Round(speciesProto.AverageHeight * ent.Comp.Height))
+            : Loc.GetString("humanoid-appearance-component-unknown-species");
+        // EE edit - height-End
 
         args.PushText(Loc.GetString("humanoid-appearance-component-examine", ("user", identity), ("age", age), ("height", height), ("species", species)));
     }
-
-    // WL-Height-Start
-    public void ApplyHeight(Entity<HumanoidProfileComponent?> ent)
-    {
-        if (!Resolve(ent, ref ent.Comp))
-            return;
-
-        var scale = System.Math.Min(System.Math.Max(ent.Comp.Height / 165f, MinHeightScale), MaxHeightScale);
-        _scale.SetSpriteScale(ent, new Vector2(scale));
-    }
-
-    public void SetHeight(Entity<HumanoidProfileComponent?> ent, int height)
-    {
-        if (!Resolve(ent, ref ent.Comp))
-            return;
-
-        ent.Comp.Height = height;
-        Dirty(ent, ent.Comp);
-        ApplyHeight(ent);
-    }
-    // WL-Height-End
 
     /// <summary>
     /// Takes ID of the species prototype, returns UI-friendly name of the species.

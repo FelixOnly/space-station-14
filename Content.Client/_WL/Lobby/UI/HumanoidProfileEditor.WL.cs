@@ -26,8 +26,6 @@ public sealed partial class HumanoidProfileEditor
 
     private RecordOptionButton? _brainSourceButton; // WL-Records
 
-    private LineEdit HeightEdit => CHeightEdit; // WL-Height
-
     private TextEdit _oocTextEdit = null!; // WL-OOCText
 
     private List<ConfederationRecordsPrototype> _confederations = new(); // WL-Records
@@ -313,7 +311,10 @@ public sealed partial class HumanoidProfileEditor
                 Profile.Country,
                 Profile.DateOfBirth,
                 Profile.Age,
-                Profile.Height);
+                // EE edit - height-Start
+                (int) MathF.Round((species?.AverageHeight ?? 176.1f) * Profile.Height)
+                // EE edit - height-End
+                );
         }
 
         if (_generalRecordNameEdit != null)
@@ -343,11 +344,6 @@ public sealed partial class HumanoidProfileEditor
                 }
             }
         }
-    }
-
-    private void UpdateHeightEdit()
-    {
-        HeightEdit.Text = Profile?.Height.ToString() ?? "";
     }
 
     private void UpdateOocTextEdit()
@@ -438,12 +434,5 @@ public sealed partial class HumanoidProfileEditor
 
         Profile = Profile.WithOocText(content);
         SetDirty();
-    }
-
-    private void SetCharHeight(int newHeight)
-    {
-        Profile = Profile?.WithHeight(newHeight);
-        IsDirty = true;
-        UpdateRecordsEdit();
     }
 }

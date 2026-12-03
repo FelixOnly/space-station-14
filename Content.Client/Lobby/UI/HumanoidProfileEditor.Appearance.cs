@@ -250,6 +250,7 @@ public sealed partial class HumanoidProfileEditor
         UpdateRecordsEdit(); // WL-Changes-Records
         UpdateLanguagesEdit(); // WL-Languages
         ReloadPreview();
+        UpdateHeightWidthSliders(); // EE edit - height
     }
 
     private void SetAge(int newAge)

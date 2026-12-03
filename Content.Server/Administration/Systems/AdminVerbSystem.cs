@@ -656,9 +656,9 @@ namespace Content.Server.Administration.Systems
                     Icon = new SpriteSpecifier.Texture(new("/Textures/Interface/VerbIcons/settings.svg.192dpi.png")),
                     Act = () =>
                     {
-                        _quickDialog.OpenDialog(player, "Изменение роста", "Рост", (int newHeight) =>
+                        _quickDialog.OpenDialog(player, "Изменение роста", "Рост", "Ширина", (int newHeight, int newWidth) =>
                         {
-                            _adminSystem.HeightChange(args.Target, newHeight);
+                            _adminSystem.HeightWidthChange(args.Target, newHeight, newWidth);
                         });
                     },
                     Impact = LogImpact.Extreme,

@@ -260,7 +260,7 @@ namespace Content.Server.Database
             profile.BarkMaxDelay = humanoid.BarkMaxDelay;
             // WL-Changes-End
             profile.Age = humanoid.Age;
-            profile.Height = humanoid.Height; // WL-Height
+            profile.HeightScale = humanoid.Height; // EE edit - height
             profile.Sex = humanoid.Sex.ToString();
             profile.Voice = humanoid.Voice.ToString();
             profile.Gender = humanoid.Gender.ToString();

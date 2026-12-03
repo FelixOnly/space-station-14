@@ -4,6 +4,7 @@ using Content.Shared.Access.Components;
 using Content.Shared.Access.Systems;
 using Content.Shared.Forensics.Components;
 using Content.Shared.GameTicking;
+using Content.Shared.Humanoid.Prototypes; // EE edit - height
 using Content.Shared.Inventory;
 using Content.Shared.PDA;
 using Content.Shared.Preferences;
@@ -40,6 +41,7 @@ namespace Content.Shared.StationRecords.Systems;
 public sealed partial class StationRecordsSystem : EntitySystem
 {
     [Dependency] private IGameTiming _timing = default!;
+    [Dependency] private IPrototypeManager _proto = default!; // EE edit - height
     [Dependency] private InventorySystem _inventory = default!;
     [Dependency] private StationRecordKeyStorageSystem _keyStorage = default!;
     [Dependency] private SharedIdCardSystem _idCard = default!;
@@ -210,7 +212,9 @@ public sealed partial class StationRecordsSystem : EntitySystem
             Confederation = profile.Confederation,
             Country = profile.Country,
             DateOfBirth = profile.DateOfBirth,
-            Height = profile.Height,
+            // EE edit - height-Start
+            Height = (int) MathF.Round(_proto.Index<SpeciesPrototype>(species).AverageHeight * profile.Height),
+            // EE edit - height-End
             Sex = profile.Sex, // WL-Changes-Records
             Fullname = profile.FullName,
             Languages = languages

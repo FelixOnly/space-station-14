@@ -29,6 +29,8 @@ using Robust.Client.Utility;
 using Robust.Shared.Configuration;
 using Robust.Shared.ContentPack;
 using Robust.Shared.Enums;
+using Robust.Shared.Physics; // EE edit - height
+using Robust.Shared.Physics.Systems; // EE edit - height
 using Robust.Shared.Prototypes;
 using Robust.Shared.Utility;
 using Direction = Robust.Shared.Maths.Direction;
@@ -288,19 +290,28 @@ namespace Content.Client.Lobby.UI
 
             #endregion Age
 
-            // WL-Height-Start
-            #region Height
+            // EE edit - height-Start
+            #region Height and Width
 
-            HeightEdit.OnTextChanged += args =>
+            HeightSlider.OnValueChanged += _ => UpdateDimensions(SliderUpdate.Height);
+            WidthSlider.OnValueChanged += _ => UpdateDimensions(SliderUpdate.Width);
+
+            HeightReset.OnPressed += _ =>
             {
-                if (!int.TryParse(args.Text, out var newHeight))
-                    return;
-
-                SetCharHeight(newHeight);
+                var species = _species.Find(x => x.ID == Profile?.Species) ?? _species.First();
+                HeightSlider.Value = species.DefaultHeightScale;
+                UpdateDimensions(SliderUpdate.Height);
             };
 
-            #endregion Height
-            // WL-Height-End
+            WidthReset.OnPressed += _ =>
+            {
+                var species = _species.Find(x => x.ID == Profile?.Species) ?? _species.First();
+                WidthSlider.Value = species.DefaultWidthScale;
+                UpdateDimensions(SliderUpdate.Width);
+            };
+
+            #endregion Height and Width
+            // EE edit - height-End
 
             #region Gender
 
@@ -325,6 +336,7 @@ namespace Content.Client.Lobby.UI
                 SetSpecies(_species[args.Id].ID);
                 OnSkinColorOnValueChanged();
                 UpdateCustomSpecieNameEdit(); // Starlight
+                UpdateHeightWidthSliders(); // EE edit - height
             };
 
             #region Skin
@@ -532,7 +544,6 @@ namespace Content.Client.Lobby.UI
             UpdateSkinColor();
             UpdateSpawnPriorityControls();
             UpdateJobSubnameControls(); // WL-subnames: Pupchansky
-            UpdateHeightEdit(); // WL-height
             UpdateOocTextEdit(); // WL-OocText
             UpdateRecordsEdit(); // WL-Records
             UpdateLanguagesEdit(); // WL-Languages
@@ -541,6 +552,7 @@ namespace Content.Client.Lobby.UI
             UpdateSaveButton();
             UpdateMarkings();
             UpdateTTSVoicesControls(); // Corvax-TTS
+            UpdateHeightWidthSliders(); // EE edit - height
 
             RefreshAntags();
             RefreshJobs();
@@ -567,6 +579,7 @@ namespace Content.Client.Lobby.UI
                 return;
 
             SpriteView.ReloadProfilePreview(Profile);
+            UpdateWeight(); // EE edit - height
 
             // Check and set the dirty flag to enable the save/reset buttons as appropriate.
             SetDirty();
@@ -600,5 +613,115 @@ namespace Content.Client.Lobby.UI
         {
             SpriteView.OverrideDirection = (Direction)((int)direction % 4 * 2);
         }
+
+        // EE edit - height-Start
+        private enum SliderUpdate
+        {
+            Height,
+            Width,
+            Both
+        }
+
+        private void SetProfileHeight(float height)
+        {
+            Profile = Profile?.WithHeight(height);
+            ReloadProfilePreview();
+            IsDirty = true;
+        }
+
+        private void SetProfileWidth(float width)
+        {
+            Profile = Profile?.WithWidth(width);
+            ReloadProfilePreview();
+            IsDirty = true;
+        }
+
+        private void UpdateHeightWidthSliders()
+        {
+            if (Profile is null)
+                return;
+
+            var species = _species.Find(x => x.ID == Profile?.Species) ?? _species.First();
+
+            // we increase the min/max values of the sliders before we set their value, just so that we don't accidentally clamp down on a value loaded from a profile when we shouldn't
+            HeightSlider.MinValue = 0;
+            HeightSlider.MaxValue = 2;
+            HeightSlider.SetValueWithoutEvent(Profile?.Height ?? species.DefaultHeightScale);
+            HeightSlider.MinValue = species.MinHeightScale;
+            HeightSlider.MaxValue = species.MaxHeightScale;
+
+            WidthSlider.MinValue = 0;
+            WidthSlider.MaxValue = 2;
+            WidthSlider.SetValueWithoutEvent(Profile?.Width ?? species.DefaultWidthScale);
+            WidthSlider.MinValue = species.MinWidthScale;
+            WidthSlider.MaxValue = species.MaxWidthScale;
+
+            var height = MathF.Round(species.AverageHeight * HeightSlider.Value);
+            HeightLabel.Text = Loc.GetString("humanoid-profile-editor-height-label", ("height", (int) height));
+
+            var width = MathF.Round(species.AverageWidth * WidthSlider.Value);
+            WidthLabel.Text = Loc.GetString("humanoid-profile-editor-width-label", ("width", (int) width));
+
+            UpdateDimensions(SliderUpdate.Both);
+        }
+
+        private void UpdateDimensions(SliderUpdate updateType)
+        {
+            if (Profile == null)
+                return;
+
+            var species = _species.Find(x => x.ID == Profile?.Species) ?? _species.First();
+
+            var heightValue = Math.Clamp(HeightSlider.Value, species.MinHeightScale, species.MaxHeightScale);
+            var widthValue = Math.Clamp(WidthSlider.Value, species.MinWidthScale, species.MaxWidthScale);
+            var sizeRatio = species.SizeRatio;
+            var ratio = heightValue / widthValue;
+
+            if (updateType == SliderUpdate.Height || updateType == SliderUpdate.Both)
+                if (ratio < 1 / sizeRatio || ratio > sizeRatio)
+                    widthValue = heightValue / (ratio < 1 / sizeRatio ? (1 / sizeRatio) : sizeRatio);
+
+            if (updateType == SliderUpdate.Width || updateType == SliderUpdate.Both)
+                if (ratio < 1 / sizeRatio || ratio > sizeRatio)
+                    heightValue = widthValue * (ratio < 1 / sizeRatio ? (1 / sizeRatio) : sizeRatio);
+
+            heightValue = Math.Clamp(heightValue, species.MinHeightScale, species.MaxHeightScale);
+            widthValue = Math.Clamp(widthValue, species.MinWidthScale, species.MaxWidthScale);
+
+            HeightSlider.SetValueWithoutEvent(heightValue);
+            WidthSlider.SetValueWithoutEvent(widthValue);
+
+            SetProfileHeight(heightValue);
+            SetProfileWidth(widthValue);
+
+            var height = MathF.Round(species.AverageHeight * HeightSlider.Value);
+            HeightLabel.Text = Loc.GetString("humanoid-profile-editor-height-label", ("height", (int) height));
+
+            var width = MathF.Round(species.AverageWidth * WidthSlider.Value);
+            WidthLabel.Text = Loc.GetString("humanoid-profile-editor-width-label", ("width", (int) width));
+
+            UpdateWeight();
+        }
+
+        private void UpdateWeight()
+        {
+            if (Profile == null)
+                return;
+
+            var species = _species.Find(x => x.ID == Profile.Species) ?? _species.First();
+            _prototypeManager.Index<EntityPrototype>(species.Prototype).TryComp<FixturesComponent>(out var fixture, _entManager.ComponentFactory);
+
+            if (fixture != null)
+            {
+                var avg = (Profile.Width + Profile.Height) / 2;
+                var weight = FixtureSystem.GetMassData(fixture.Fixtures["fix1"].Shape, fixture.Fixtures["fix1"].Density).Mass * avg;
+                WeightLabel.Text = Loc.GetString("humanoid-profile-editor-weight-label", ("weight", (int) weight));
+            }
+            else // Whelp, the fixture doesn't exist, guesstimate it instead
+                WeightLabel.Text = Loc.GetString("humanoid-profile-editor-weight-label", ("weight", (int) 71));
+
+            SpriteView.InvalidateMeasure();
+        }
+        // EE edit - height-End
     }
 }

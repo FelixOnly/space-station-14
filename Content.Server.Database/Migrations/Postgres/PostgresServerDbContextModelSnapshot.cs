@@ -1274,6 +1274,11 @@ namespace Content.Server.Database.Migrations.Postgres
                         .HasColumnType("integer")
                         .HasColumnName("height");
 
+                    // EE edit - height
+                    b.Property<float?>("HeightScale")
+                        .HasColumnType("real")
+                        .HasColumnName("height_scale");
+
                     b.Property<JsonDocument>("Markings")
                         .HasColumnType("jsonb")
                         .HasColumnName("markings");
