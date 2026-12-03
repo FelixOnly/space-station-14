@@ -1,4 +1,6 @@
 # Names
+chat-emote-name-mars = Mars
+chat-emote-name-wurble = Wurble
 chat-emote-name-scream = Scream
 chat-emote-name-laugh = Laugh
 chat-emote-name-honk = Honk
@@ -88,6 +90,9 @@ chat-emote-msg-flap = flaps {POSS-ADJ($entity)} wings.
 chat-emote-msg-blink = blinks.
 chat-emote-msg-hiss = hisses!
 chat-emote-msg-caw = caws.
+# Shadowkin (Orion)
+chat-emote-msg-mars = mars.
+chat-emote-msg-wurble = wurbles.
 # WL-Changes:
 chat-emote-msg-hissing = Hissing!
 chat-emote-msg-meow = Meow
