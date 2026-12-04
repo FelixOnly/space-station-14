@@ -1,0 +1,509 @@
+- type: marking
+  id: Fangs
+  bodyPart: Snout
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Reptilian/snout.rsi
+    state: fangs
+
+- type: marking
+  id: DwarfConstellationRFoot
+  bodyPart: RFoot
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/rfoot.rsi
+    state: constellation
+  shader: unshaded
+
+# LHand
+
+- type: marking
+  id: DwarfConstellationRLeg
+  bodyPart: RLeg
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/rleg.rsi
+    state: constellation
+  shader: unshaded
+
+# LLeg
+
+- type: marking
+  id: TattooAnchor
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#3894C5"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: anchor
+
+- type: marking
+  id: TattooHeartL
+  bodyPart: LArm
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ff254c"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/larm.rsi
+    state: heart
+
+- type: marking
+  id: HijabSimpleLizard
+  bodyPart: HeadSide
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Reptilian/headside.rsi
+    state: hijabsimple
+
+- type: marking
+  id: DwarfMarkBear
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/chest.rsi
+    state: markbear
+  shader: unshaded
+
+- type: marking
+  id: BurqaSolidLizard
+  bodyPart: HeadSide
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Reptilian/headside.rsi
+    state: burqa
+
+- type: marking
+  id: DwarfConstellationHead
+  bodyPart: Head
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/head.rsi
+    state: constellation
+  shader: unshaded
+
+- type: marking
+  id: ProstheticShoulderL
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#E4E4E4"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: prostheticshoulderleft
+
+- type: marking
+  id: DwarfConstellationLFoot
+  bodyPart: LFoot
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/lfoot.rsi
+    state: constellation
+  shader: unshaded
+
+# RFoot
+
+- type: marking
+  id: TailSnailLizard
+  bodyPart: Tail
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Reptilian/tail.rsi
+    state: snizard1
+  - sprite: _Impstation/Mobs/Customization/Reptilian/tail.rsi
+    state: snizard2
+  - sprite: _Impstation/Mobs/Customization/Reptilian/tail.rsi
+    state: snizard3
+
+# RArmExtension
+
+- type: marking
+  id: DwarfConstellationRArm
+  bodyPart: RArm
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/rarm.rsi
+    state: constellation
+  shader: unshaded
+
+# LArm
+
+- type: marking
+  id: TattooHeartR
+  bodyPart: RArm
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ff254c"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/rarm.rsi
+    state: heart
+
+- type: marking
+  id: TattooCode2
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: code2
+
+- type: marking
+  id: TattooCode4
+  bodyPart: RArm
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/rarm.rsi
+    state: code4
+
+- type: marking
+  id: ProstheticShoulderR
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#E4E4E4"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: prostheticshoulderright
+
+- type: marking
+  id: DwarfConstellationLHand
+  bodyPart: LHand
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/lhand.rsi
+    state: constellation
+  shader: unshaded
+
+- type: marking
+  id: VoxTailSplit2
+  bodyPart: Tail
+  forcedColoring: true
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Vox/tail.rsi
+    state: split
+
+- type: marking
+  id: DwarfConstellationLLeg
+  bodyPart: LLeg
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/lleg.rsi
+    state: constellation
+  shader: unshaded
+
+# UndergarmentBottom
+
+# UndergarmentTop
+
+# LFoot
+
+- type: marking
+  id: DwarfConstellationChest
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/chest.rsi
+    state: constellation
+  shader: unshaded
+
+- type: marking
+  id: TattooCode1
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: code1
+
+- type: marking
+  id: DwarfTattooShootingStar
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/chest.rsi
+    state: shootingstar
+  shader: unshaded
+
+# Head
+
+- type: marking
+  id: HijabFashionableLizard
+  bodyPart: HeadSide
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Reptilian/headside.rsi
+    state: hijabchic
+
+- type: marking
+  id: DwarfHeadGlow
+  bodyPart: Head
+  forcedColoring: true
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/head.rsi
+    state: glow
+  shader: unshaded
+
+
+# Snout
+
+# Eyes
+
+# RArm
+
+- type: marking
+  id: TichelFashionableLizard
+  bodyPart: HeadSide
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Reptilian/headside.rsi
+    state: tichelfashionable
+
+# HeadTop
+
+- type: marking
+  id: DwarfMarkCobra
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/chest.rsi
+    state: markcobra
+  shader: unshaded
+
+- type: marking
+  id: DwarfBearCheeks
+  bodyPart: Head
+  forcedColoring: true
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/head.rsi
+    state: bearcheeks
+  shader: unshaded
+
+- type: marking
+  id: VoxTailShort1
+  bodyPart: Tail
+  forcedColoring: true
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Vox/tail.rsi
+    state: short
+
+- type: marking
+  id: TattooCode3
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: code3
+
+- type: marking
+  id: DwarfConstellationRHand
+  bodyPart: RHand
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/rhand.rsi
+    state: constellation
+  shader: unshaded
+
+- type: marking
+  id: DwarfMarkKangarooLHand
+  bodyPart: LHand
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/lhand.rsi
+    state: markkangaroo
+  shader: unshaded
+
+# RHand
+
+- type: marking
+  id: TichelSimpleLizard
+  bodyPart: HeadSide
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Reptilian/headside.rsi
+    state: tichelsimple
+
+- type: marking
+  id: TattooCode5
+  bodyPart: RArm
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/rarm.rsi
+    state: code5
+
+- type: marking
+  id: MothFireflyOverlay
+  bodyPart: Tail
+  layering:
+    firefly_secondary_behind: TailBehind
+    firefly_secondary_front: TailBehindBackpack
+  colorLinks:
+    firefly_secondary_behind: firefly_secondary_front
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Moth/taillayers.rsi
+    state: firefly_secondary_behind
+  - sprite: _Impstation/Mobs/Customization/Moth/taillayers.rsi
+    state: firefly_secondary_front
+
+- type: marking
+  id: TattooVinesHumanoid
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#379d0e"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: vines
+
+- type: marking
+  id: NiqabLizard
+  bodyPart: HeadSide
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Reptilian/headside.rsi
+    state: niqab
+
+- type: marking
+  id: DwarfMarkKangarooRHand
+  bodyPart: RHand
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/rhand.rsi
+    state: markkangaroo
+  shader: unshaded
+
+# FacialHair
+
+# Hair
+
+# HeadSide
+
+# HeadTop
+
+# Tail
+
+# RArmExtension
+
+- type: marking
+  id: TattooDragon
+  bodyPart: Chest
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: dragontattoo1
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: dragontattoo2
+
+- type: marking
+  id: DwarfConstellationLArm
+  bodyPart: LArm
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/larm.rsi
+    state: constellation
+  shader: unshaded
+
+# RLeg
+
+- type: marking
+  id: DwarfMarkSpider
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/chest.rsi
+    state: markspider
+  shader: unshaded
+

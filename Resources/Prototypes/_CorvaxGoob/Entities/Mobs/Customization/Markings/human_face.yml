@@ -1,0 +1,15 @@
+﻿# Ported from Goob-station-Master (Resources\Prototypes\_CorvaxGoob\Entities\Mobs\Customization\Markings\human_face.yml)
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: FaceNoseclip
+  bodyPart: Head
+  groupWhitelist: [Human, Slime, Felinid] # goob edit - yowies
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#ffffff"
+  sprites:
+  - sprite: _CorvaxGoob/Mobs/Customization/human_face.rsi
+    state: noseclip

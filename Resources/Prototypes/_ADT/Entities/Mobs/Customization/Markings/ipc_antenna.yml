@@ -1,0 +1,137 @@
+# Simple Station
+
+- type: marking
+  id: ADTIPCAntennaTv
+  bodyPart: Hair
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+      state: ipc_antenna_tv
+
+- type: marking
+  id: ADTIPCAntennaTesla
+  bodyPart: Hair
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+      state: ipc_antenna_tesla
+
+# - type: marking
+#   speciesRestriction: [IPC]
+#   id: ADTIPCAntennaLightb
+#   bodyPart: Hair
+#   markingCategory: Hair
+#   sprites:
+#     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+#       state: ipc_antenna_lightb
+
+# - type: marking
+#   speciesRestriction: [IPC]
+#   id: ADTIPCAntennaLight
+#   bodyPart: Hair
+#   markingCategory: Hair
+#   sprites:
+#     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+#       state: ipc_antenna_light
+
+- type: marking
+  id: ADTIPCAntennaCyberhead
+  bodyPart: Hair
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+      state: ipc_antenna_cyberhead
+
+# - type: marking
+#   speciesRestriction: [IPC]
+#   id: ADTIPCAntennaSidelights
+#   bodyPart: Hair
+#   markingCategory: Hair
+#   sprites:
+#     - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+#       state: ipc_antenna_sidelights
+
+- type: marking
+  id: ADTIPCAntennaAntlers
+  bodyPart: Hair
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+      state: ipc_antenna_antlers
+
+- type: marking
+  id: ADTIPCAntennaDroneeyes
+  bodyPart: Hair
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+      state: ipc_antenna_droneeyes
+
+- type: marking
+  id: ADTIPCAntennaCrowned
+  bodyPart: Hair
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+      state: ipc_antenna_crowned
+
+- type: marking
+  id: ADTIPCAntennaTowers
+  bodyPart: Hair
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+      state: ipc_antenna_towers
+
+#Иллюми
+
+- type: marking
+  id: ADTIPCAntennaDuality
+  bodyPart: Hair
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+      state: ipc_antenna_duality
+
+- type: marking
+  id: ADTIPCAntennaHoloaura
+  bodyPart: Hair
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+      state: ipc_antenna_holo_aura
+
+- type: marking
+  id: ADTIPCAntennaWireless
+  bodyPart: Hair
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+      state: ipc_antenna_wireless_connection
+
+- type: marking
+  id: ADTIPCAntennaSmallEye
+  bodyPart: Hair
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+      state: ipc_antenna_eye
+
+- type: marking
+  id: ADTIPCAntennaModule
+  bodyPart: Hair
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+      state: ipc_antenna_module
+
+- type: marking
+  id: ADTIPCAntennaFox
+  bodyPart: Hair
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+      state: ipc_antenna_fox
+
+#Празат
+
+- type: marking
+  id: ADTIPCAntennaCat
+  bodyPart: Hair
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+      state: ipc_antenna_cat
+
+- type: marking
+  id: ADTIPCAntennaTvAlt
+  bodyPart: Hair
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_antenna.rsi
+      state: ipc_antenna_tvalt

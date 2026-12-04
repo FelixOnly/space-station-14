@@ -1,0 +1,298 @@
+﻿# Ported from Goob-station-Master (Resources\Prototypes\_ADT\Entities\Mobs\Customization\Markings\ipc_screens.yml)
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenPoxui
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_poxui
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenAbsolutepoxui
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_absolute_poxui
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenAwesome
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_awesome
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenBestfriend
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_best_friend
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenBigsmile
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_bigsmile
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenBoredom
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_boredom
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenClown
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_clown
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenCreeper
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_creeper
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenDealmaker
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_dealmaker
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenMime
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_mime
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenMonkey
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_monkey
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenMrgutsy
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_mr_gutsy
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenNerd
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_nerd
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenNya
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_nya
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenOko
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_oko
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenRock
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_rock
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenSkull
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_skull
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenTenna
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_tenna
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenCuteNeutral
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_cute_neutral
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenCuteEyes
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_cute_eyes
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenCuteAngry
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_cute_angry
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenCuteSuspicious
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_cute_suspicious
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenCuteWorried
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_cute_worried
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenCuteSmirking
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_cute_smirking
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenCuteCryed
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_cute_cryed
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenCuteLaughing
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_cute_laughing
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenCuteQuestioningly
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_cute_questioningly
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenCuteUnsurprised
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_cute_unsurprised
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenPacifist1
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_pacifist_1
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenPacifist2
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_pacifist_2
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenAscended
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_ascended
+      shader: unshaded
+
+- type: marking
+  groupWhitelist: [Ipc]
+  id: ADTIPCScreenMonoeyeAlt
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_monoeye_alt
+      shader: unshaded
+
+- type: marking
+  id: ADTIPCScreenBroken
+  groupWhitelist: [Ipc]
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_screens.rsi
+      state: ipc_screen_broken

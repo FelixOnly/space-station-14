@@ -1,0 +1,410 @@
+- type: marking
+  id: TajaranEarsStubby
+  bodyPart: HeadTop
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/felinid_ears.rsi
+    state: stubby_outer
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/felinid_ears.rsi
+    state: stubby_inner
+
+- type: marking
+  id: YowieFurFeetLeft
+  bodyPart: LFoot
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_feet_left
+
+- type: marking
+  id: dogEars
+  bodyPart: HeadTop
+  sprites:
+    - sprite: _Goobstation/Mobs/Customization/dog_markings.rsi
+      state: dog_ears_standard
+
+- type: marking
+  id: dogTailWag
+  bodyPart: Tail
+  sprites:
+    - sprite: _Goobstation/Mobs/Customization/dog_markings.rsi
+      state: dog_tail_animated
+
+- type: marking
+  id: TajaranEarsDroopy
+  bodyPart: HeadTop
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/felinid_ears.rsi
+    state: droopy_outer
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/felinid_ears.rsi
+    state: droopy_inner
+
+- type: marking
+  id: TajaranHeadTiger
+  bodyPart: Head
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/head.rsi
+    state: tiger_face
+
+- type: marking
+  id: TajaranEarsSeparate
+  bodyPart: HeadTop
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/ears.rsi
+    state: outears
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/ears.rsi
+    state: inears
+
+- type: marking
+  id: TajaranHeadNose
+  bodyPart: Head
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/head.rsi
+    state: nose
+
+- type: marking
+  id: ResomiFeathersBig
+  bodyPart: Tail
+  sprites:
+  - sprite: _Floofstation/Mobs/Customization/resomi_parts.rsi
+    state: tail
+  - sprite: _Goobstation/Mobs/Customization/Resomi/Resomi_tail.rsi
+    state: resomibigtail
+# Resomi head
+
+- type: marking
+  id: TajaranHeadMuzzleLarge
+  bodyPart: Head
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/head.rsi
+    state: muzzle_large
+
+- type: marking
+  id: TajaranTorsoCrest
+  bodyPart: Chest
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/torso.rsi
+    state: crest
+
+- type: marking
+  id: TajaranOverlayPatch
+  bodyPart: LLeg
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/overlays.rsi
+    state: patch
+
+- type: marking
+  id: YowieFurHead
+  bodyPart: Head
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_head
+
+- type: marking
+  id: TajaranTailAnimated # WormixWagging
+  bodyPart: Tail
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/tails.rsi
+    state: tail_anim
+
+- type: marking
+  id: ResomiEars
+  bodyPart: HeadTop
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Resomi/Resomi_headtop.rsi
+    state: resomi_ears
+# Resomi Chest
+
+- type: marking
+  id: YowieFurLegRight
+  bodyPart: RLeg
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_leg_right
+
+- type: marking
+  id: YowieFurLegLeft
+  bodyPart: LLeg
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_leg_left
+
+- type: marking
+  id: YowieFurFeetRight
+  bodyPart: RFoot
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_feet_right
+
+- type: marking
+  id: TajaranTorsoFullBelly
+  bodyPart: Chest
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/torso.rsi
+    state: fullbelly
+
+# Overlays
+
+- type: marking
+  id: FelinidTailFoxtail
+  bodyPart: Tail
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Felinid/foxtail.rsi
+    state: base_fox_tail
+  - sprite: _Goobstation/Mobs/Customization/Felinid/foxtail.rsi
+    state: base_fox_tail_tip
+
+- type: marking
+  id: TajaranHeadPoints
+  bodyPart: Head
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/head.rsi
+    state: points
+
+- type: marking
+  id: TajaranEarsCurled
+  bodyPart: HeadTop
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/felinid_ears.rsi
+    state: curled_outer
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/felinid_ears.rsi
+    state: curled_inner
+
+- type: marking
+  id: TajaranTorsoBelly
+  bodyPart: Chest
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/torso.rsi
+    state: belly
+
+- type: marking
+  id: TajaranHeadMuzzle
+  bodyPart: Head
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/head.rsi
+    state: muzzle
+
+- type: marking
+  id: YowieFurArmRight
+  bodyPart: RArm
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_arm_right
+
+- type: marking
+  id: TajaranTailRetro
+  bodyPart: Tail
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/tails.rsi
+    state: tail
+
+- type: marking
+  id: TajaranEarsTall
+  bodyPart: HeadTop
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/felinid_ears.rsi
+    state: tall_outer
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/felinid_ears.rsi
+    state: tall_inner
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/felinid_ears.rsi
+    state: tall_fuzz
+
+- type: marking
+  id: TajaranTailAnimRings
+  bodyPart: Tail
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/tails.rsi
+    state: tail_anim
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/tail_markings.rsi
+    state: tail_anim_rings
+
+# Tajaran Ears
+
+- type: marking
+  id: TajaranHeadPatches
+  bodyPart: Head
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/head.rsi
+    state: patch
+
+# Tajaran Torso
+
+- type: marking
+  id: LizardHornsEasternDragon
+  bodyPart: HeadTop
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/reptilian.rsi
+    state: dragon-antlers-left
+  - sprite: _Goobstation/Mobs/Customization/reptilian.rsi
+    state: dragon-antlers-right
+
+- type: marking
+  id: TajaranEarsRetro
+  bodyPart: HeadTop
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/ears.rsi
+    state: ears
+
+- type: marking
+  id: TajaranEarsSeparateNear
+  bodyPart: HeadTop
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/ears.rsi
+    state: outears_near
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/ears.rsi
+    state: inears_near
+
+# Tajaran Head/Face
+
+- type: marking
+  id: dogEarsWag
+  bodyPart: HeadTop
+  sprites:
+    - sprite: _Goobstation/Mobs/Customization/dog_markings.rsi
+      state: dog_ears_animated
+
+- type: marking
+  id: ResomiFluffyChest
+  bodyPart: Tail
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Resomi/Resomi_chest.rsi
+    state: resomifluffchest
+
+- type: marking
+  id: TajaranEarsBasic
+  bodyPart: HeadTop
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/felinid_ears.rsi
+    state: basic_outer
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/felinid_ears.rsi
+    state: basic_inner
+
+- type: marking
+  id: TajaranTailRetroRings
+  bodyPart: Tail
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/tails.rsi
+    state: tail
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/tail_markings.rsi
+    state: tail_rings
+
+- type: marking
+  id: YowieFurArmLeft
+  bodyPart: LArm
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_arm_left
+
+- type: marking
+  id: TajaranEarsRetroNear
+  bodyPart: HeadTop
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/ears.rsi
+    state: ears_near
+
+- type: marking
+  id: YowieFurGroin
+  bodyPart: Groin
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_groin
+
+- type: marking
+  id: dogTail
+  bodyPart: Tail
+  sprites:
+    - sprite: _Goobstation/Mobs/Customization/dog_markings.rsi
+      state: dog_tail_standard
+
+- type: marking
+  id: YowieFurChest
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_chest
+
+- type: marking
+  id: TajaranHeadTigerAlt
+  bodyPart: Head
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/head.rsi
+    state: tiger_head
+
+- type: marking
+  id: TajaranOverlayPoints
+  bodyPart: LLeg
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/overlays.rsi
+    state: points
+
+# Felinid Ears, adapted for tajaran (all needed to be higher up and/or modified to fit better)
+
+- type: marking
+  id: TajaranEarsFuzzy
+  bodyPart: HeadTop
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/felinid_ears.rsi
+    state: basic_outer
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/felinid_ears.rsi
+    state: fuzzy_inner
+
+- type: marking
+  id: TajaranEarsTorn
+  bodyPart: HeadTop
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/felinid_ears.rsi
+    state: torn_outer
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/felinid_ears.rsi
+    state: torn_inner
+
+- type: marking
+  id: TajaranEarsWide
+  bodyPart: HeadTop
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/felinid_ears.rsi
+    state: wide_outer
+  - sprite: _Goobstation/Mobs/Customization/Tajaran/felinid_ears.rsi
+    state: wide_inner

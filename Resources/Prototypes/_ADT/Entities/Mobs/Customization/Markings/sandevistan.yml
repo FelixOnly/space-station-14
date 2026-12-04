@@ -1,0 +1,6 @@
+- type: marking
+  id: ADTSandevistan
+  bodyPart: Chest
+  sprites:
+    - sprite: _ADT/Implants/sandevistan.rsi
+      state: sandy_marking

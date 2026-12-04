@@ -7,7 +7,7 @@
       required: false
     enum.HumanoidVisualLayers.FacialHair:
       limit: 2 # WL-changes
-      onlyGroupWhitelisted: true
+      onlyGroupWhitelisted: false
       required: false
     enum.HumanoidVisualLayers.Head:
       limit: 3
@@ -39,11 +39,6 @@
     enum.HumanoidVisualLayers.RHand:
       limit: 2
       required: false
-    #WL-Changes-start
-    enum.HumanoidVisualLayers.Socks:
-      limit: 1
-      required: false
-    #WL-Changes-end
     enum.HumanoidVisualLayers.LLeg:
       limit: 2
       required: false
@@ -56,14 +51,6 @@
     enum.HumanoidVisualLayers.RFoot:
       limit: 2
       required: false
-    enum.HumanoidVisualLayers.UndergarmentTop:
-      limit: 1
-      required: false
-      nudityDefault: [ UndergarmentTopTanktopVulpkanin ]
-    enum.HumanoidVisualLayers.UndergarmentBottom:
-      limit: 1
-      required: false
-      nudityDefault: [ UndergarmentBottomBoxersVulpkanin ]
 
 - type: entity
   parent: BaseSpeciesAppearance

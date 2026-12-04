@@ -96,7 +96,7 @@
       sprite: Mobs/Species/Gingerbread/parts.rsi
   - type: VisualOrganMarkings
     markingData:
-      group: None
+      group: Human
 
 - type: entity
   parent: [ OrganBaseTorso, OrganGingerbreadExternal ]

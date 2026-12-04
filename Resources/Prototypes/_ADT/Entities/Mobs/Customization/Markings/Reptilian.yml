@@ -1,0 +1,59 @@
+- type: marking
+  id: ReptilianDrawingKhar
+  bodyPart: Chest
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Reptilian/custom.rsi
+    state: drawing_khar
+
+- type: marking
+  id: ReptilianDrawingSkeletBody
+  bodyPart: Chest
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Reptilian/custom.rsi
+    state: drawing_skelet_body
+
+- type: marking
+  id: ReptilianDrawingSkeleton
+  bodyPart: Chest
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Reptilian/custom.rsi
+    state: drawing_skeleton
+
+- type: marking
+  id: ReptilianDrawingSun
+  bodyPart: Chest
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Reptilian/custom.rsi
+    state: drawing_sun
+
+- type: marking
+  id: ReptilianDrawingWarpaint
+  bodyPart: Chest
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Reptilian/custom.rsi
+    state: drawing_warpaint
+
+- type: marking
+  id: ReptilianLineEyes
+  bodyPart: Eyes
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Reptilian/custom.rsi
+    state: lineeyes
+
+- type: marking
+  id: SnoutEasternDNW
+  bodyPart: Snout
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Reptilian/reptilian_snouts.rsi
+      state: easterndnw_primary
+    - sprite: _ADT/Mobs/Customization/Reptilian/reptilian_snouts.rsi
+      state: easterndnw_secondary
+
+- type: marking
+  id: SnoutEasternDW
+  bodyPart: Snout
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Reptilian/reptilian_snouts.rsi
+      state: easterndw_primary
+    - sprite: _ADT/Mobs/Customization/Reptilian/reptilian_snouts.rsi
+      state: easterndnw_secondary

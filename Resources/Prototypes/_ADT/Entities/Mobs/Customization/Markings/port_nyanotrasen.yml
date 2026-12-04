@@ -1,0 +1,196 @@
+- type: marking
+  id: FelinidEarsDroopy
+  bodyPart: HeadTop
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_ears.rsi
+      state: droopy_outer
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_ears.rsi
+      state: droopy_inner
+
+- type: marking
+  id: FelinidTailBasic
+  bodyPart: Tail
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_tails.rsi
+      state: basic_tail_tip
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_tails.rsi
+      state: basic_tail_stripes_even
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_tails.rsi
+      state: basic_tail_stripes_odd
+
+- type: marking
+  id: FelinidEarsTorn
+  bodyPart: HeadTop
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_ears.rsi
+      state: torn_outer
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_ears.rsi
+      state: torn_inner
+
+- type: marking
+  id: FelinidEarsFuzzy
+  bodyPart: HeadTop
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_ears.rsi
+      state: basic_outer
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_ears.rsi
+      state: fuzzy_inner
+
+- type: marking
+  id: OniHornSingleCurved
+  bodyPart: HeadTop
+  forcedColoring: false
+  sprites:
+  - sprite: Nyanotrasen/Mobs/Customization/oni_horns.rsi
+    state: single_curved
+
+- type: marking
+  id: FelinidEarsBasic
+  bodyPart: HeadTop
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_ears.rsi
+      state: basic_outer
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_ears.rsi
+      state: basic_inner
+
+- type: marking
+  id: FelinidTailBasicWithBowAndBell
+  bodyPart: Tail
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_tails.rsi
+      state: basic_tail_tip
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_tails.rsi
+      state: basic_tail_stripes_even
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_tails.rsi
+      state: basic_tail_stripes_odd
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_tails.rsi
+      state: basic_bow
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_tails.rsi
+      state: basic_bell
+
+- type: marking
+  id: FelinidEarsTall
+  bodyPart: HeadTop
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_ears.rsi
+      state: tall_outer
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_ears.rsi
+      state: tall_inner
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_ears.rsi
+      state: tall_fuzz
+
+- type: marking
+  id: OniHornDoubleLeftBrokeCurved
+  bodyPart: HeadTop
+  forcedColoring: false
+  sprites:
+  - sprite: Nyanotrasen/Mobs/Customization/oni_horns.rsi
+    state: double_left_broke_curved
+
+- type: marking
+  id: OniHornDoubleCurved
+  bodyPart: HeadTop
+  forcedColoring: false
+  sprites:
+  - sprite: Nyanotrasen/Mobs/Customization/oni_horns.rsi
+    state: double_curved
+
+- type: marking
+  id: OniHornDoubleCurvedOutwards
+  bodyPart: HeadTop
+  forcedColoring: false
+  sprites:
+  - sprite: Nyanotrasen/Mobs/Customization/oni_horns.rsi
+    state: double_curved_outwards
+
+- type: marking
+  id: FelinidTailBasicWithBell
+  bodyPart: Tail
+  sprites:
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_tails.rsi
+      state: basic_tail_tip
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_tails.rsi
+      state: basic_tail_stripes_even
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_tails.rsi
+      state: basic_tail_stripes_odd
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_tails.rsi
+      state: basic_bell
+
+- type: marking
+  id: FelinidEarsCurled
+  bodyPart: HeadTop
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_ears.rsi
+      state: curled_outer
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_ears.rsi
+      state: curled_inner
+
+- type: marking
+  id: FelinidTailBasicWithBow
+  bodyPart: Tail
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_tails.rsi
+      state: basic_tail_tip
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_tails.rsi
+      state: basic_tail_stripes_even
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_tails.rsi
+      state: basic_tail_stripes_odd
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_tails.rsi
+      state: basic_bow
+
+- type: marking
+  id: FelinidEarsStubby
+  bodyPart: HeadTop
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_ears.rsi
+      state: stubby_outer
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_ears.rsi
+      state: stubby_inner
+
+- type: marking
+  id: OniHornSingleLeftCurved
+  bodyPart: HeadTop
+  forcedColoring: false
+  sprites:
+  - sprite: Nyanotrasen/Mobs/Customization/oni_horns.rsi
+    state: single_left_curved
+
+- type: marking
+  id: FelinidEarsWide
+  bodyPart: HeadTop
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_ears.rsi
+      state: wide_outer
+    - sprite: Nyanotrasen/Mobs/Customization/felinid_ears.rsi
+      state: wide_inner
+
+# Felinid Tails
+# Goobstation - Tajaran since they're fully compatible
+
+- type: marking
+  id: OniHornSingleRightCurved
+  bodyPart: HeadTop
+  forcedColoring: false
+  sprites:
+  - sprite: Nyanotrasen/Mobs/Customization/oni_horns.rsi
+    state: single_right_curved
+
+- type: marking
+  id: OniHornDoubleRightBrokeCurved
+  bodyPart: HeadTop
+  forcedColoring: false
+  sprites:
+  - sprite: Nyanotrasen/Mobs/Customization/oni_horns.rsi
+    state: double_right_broke_curved
+

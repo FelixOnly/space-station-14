@@ -1,0 +1,26 @@
+﻿# Ported from Goob-station-Master (Resources\Prototypes\_EinsteinEngines\Entities\Mobs\Customization\Markings\tusks.yml)
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: GoblinTusksSmall
+  bodyPart: Head
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#d9d9d9"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Customization/goblin_tusks.rsi
+    state: goblin_tusks_small
+
+- type: marking
+  id: GoblinTusksBig
+  bodyPart: Head
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#d9d9d9"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Customization/goblin_tusks.rsi
+    state: goblin_tusks_big

@@ -1,0 +1,459 @@
+#moth-Frontier
+- type: marking
+  id: ADTMothBodyClaw
+  bodyPart: Chest
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: moth_body_claw
+
+- type: marking
+  id: ADTMothBurnLeft
+  bodyPart: Head
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: moth_burn_l
+
+- type: marking
+  id: ADTMothBurnRight
+  bodyPart: Head
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: moth_burn_r
+
+- type: marking
+  id: ADTMothFaceClaw
+  bodyPart: Head
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: moth_face_claw
+
+- type: marking
+  id: ADTMothSlashLeft
+  bodyPart: Head
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: moth_slash_l
+
+- type: marking
+  id: ADTChimeraArmLeftMoth
+  bodyPart: LArm
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+          negative: true
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: arm_l_chimera_moth
+
+- type: marking
+  id: ADTProstheticArmLeftMoth
+  bodyPart: LArm
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#E4E4E4"
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: arm_l_prosthetic_moth
+
+- type: marking
+  id: ADTTwistingArmLeftMoth
+  bodyPart: LArm
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: arm_l_twisting_moth
+
+- type: marking
+  id: ADTProstheticArmRightMoth
+  bodyPart: RArm
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#E4E4E4"
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: arm_r_prosthetic_moth
+
+- type: marking
+  id: ADTTwistingArmRightMoth
+  bodyPart: RArm
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: arm_r_twisting_moth
+
+- type: marking
+  id: ADTWingsBackstabbed
+  bodyPart: Tail
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: wings_backstabbed
+
+- type: marking
+  id: ADTChestChimeraFemaleMoth
+  bodyPart: Chest
+  sexRestriction: [Female]
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+          negative: true
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: chest_chimera_f_moth
+
+- type: marking
+  id: ADTChestChimeraMaleMoth
+  bodyPart: Chest
+  sexRestriction: [Male]
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+          negative: true
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: chest_chimera_m_moth
+
+- type: marking
+  id: ADTChestTwistingLeftFemaleMoth
+  bodyPart: Chest
+  sexRestriction: [Female]
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: chest_l_twisting_f_moth
+
+- type: marking
+  id: ADTChestTwistingLeftMaleMoth
+  bodyPart: Chest
+  sexRestriction: [Male]
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: chest_l_twisting_m_moth
+
+- type: marking
+  id: ADTChestTwistingRightFemaleMoth
+  bodyPart: Chest
+  sexRestriction: [Female]
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: chest_r_twisting_f_moth
+
+- type: marking
+  id: ADTChestTwistingRightMaleMoth
+  bodyPart: Chest
+  sexRestriction: [Male]
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: chest_r_twisting_m_moth
+
+- type: marking
+  id: ADTChestStarMoth
+  bodyPart: Chest
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: chest_star_moth
+
+- type: marking
+  id: ADTHeterochromiaMoth
+  bodyPart: Eyes
+  coloring:
+    default:
+      type:
+        !type:EyeColoring
+          negative: true
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: eyes_heterochromia_moth
+
+- type: marking
+  id: ADTFootChimeraLeftMoth
+  bodyPart: LFoot
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+          negative: true
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: foot_l_chimera_moth
+
+- type: marking
+  id: ADTFootProstheticLeftMoth
+  bodyPart: LFoot
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#E4E4E4"
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: foot_l_prosthetic_moth
+
+- type: marking
+  id: ADTFootProstheticRightMoth
+  bodyPart: RFoot
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#E4E4E4"
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: foot_r_prosthetic_moth
+
+- type: marking
+  id: ADTHandChimeraLeftMoth
+  bodyPart: LHand
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+          negative: true
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: hand_l_chimera_moth
+
+- type: marking
+  id: ADTHandProstheticLeftMoth
+  bodyPart: LHand
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#E4E4E4"
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: hand_l_prosthetic_moth
+
+- type: marking
+  id: ADTHandTwistingLeftMoth
+  bodyPart: LHand
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: hand_l_twisting_moth
+
+- type: marking
+  id: ADTHandProstheticRightMoth
+  bodyPart: RHand
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#E4E4E4"
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: hand_r_prosthetic_moth
+
+- type: marking
+  id: ADTHandTwistingRightMoth
+  bodyPart: RHand
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: hand_r_twisting_moth
+
+- type: marking
+  id: ADTBadmoltMoth
+  bodyPart: Head
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: head_badmolt_moth
+
+- type: marking
+  id: ADTHeadChimeraMoth
+  bodyPart: Head
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+          negative: true
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: head_chimera_moth
+
+- type: marking
+  id: ADTEyebagsMoth
+  bodyPart: Head
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: head_eyebags_moth
+
+- type: marking
+  id: ADTHeadTwistingMoth
+  bodyPart: Head
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: head_twisting_moth
+
+- type: marking
+  id: ADTLegChimeraLeftMoth
+  bodyPart: LLeg
+  coloring:
+    default:
+      type:
+        !type:SkinColoring
+          negative: true
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: leg_l_chimera_moth
+
+- type: marking
+  id: ADTLegProstheticLeftMoth
+  bodyPart: LLeg
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#E4E4E4"
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: leg_l_prosthetic_moth
+
+- type: marking
+  id: ADTLegTwistingLeftMoth
+  bodyPart: LLeg
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: leg_l_twisting_moth
+
+- type: marking
+  id: ADTLegProstheticRightMoth
+  bodyPart: RLeg
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#E4E4E4"
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: leg_r_prosthetic_moth
+
+- type: marking
+  id: ADTLegTwistingRightMoth
+  bodyPart: RLeg
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: leg_r_twisting_moth
+
+- type: marking
+  id: ADTTorsoIncisionMoth
+  bodyPart: Chest
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/moth.rsi
+    state: torso_incision_moth
+
+- type: marking
+  id: ADTMothTrueButterfly
+  bodyPart: Tail
+  forcedColoring: false
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: mothtruebutterfly1
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: mothtruebutterfly2
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: mothtruebutterfly3
+
+- type: marking
+  id: ADTMothRhinoBeetle
+  bodyPart: Tail
+  forcedColoring: false
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: rhinobeetle1
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: rhinobeetle2
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: rhinobeetle3
+
+- type: marking
+  id: ADTMothGlasswing
+  bodyPart: Tail
+  forcedColoring: false
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: glasswing1
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: glasswing2
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: glasswing3
+
+- type: marking
+  id: ADTMothBee
+  bodyPart: Tail
+  forcedColoring: false
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: bee1
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: bee2
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: bee3
+
+- type: marking
+  id: ADTMothGlowAntenna
+  bodyPart: Head
+  forcedColoring: false
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/animatedmarkings.rsi
+    state: mothglowantenna
+  shader: unshaded
+
+- type: marking
+  id: ADTMothFirefly
+  bodyPart: Tail
+  forcedColoring: false
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: mothfirefly2
+
+- type: marking
+  id: ADTMothBeetleTail
+  bodyPart: Tail
+  forcedColoring: false
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: beetle1
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: beetle2
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: beetle3
+
+- type: marking
+  id: ADTMothBeetleHorn1
+  bodyPart: Head
+  forcedColoring: true
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: mothbeetlehorn1
+
+- type: marking
+  id: ADTMothBeetleHorn2
+  bodyPart: Head
+  forcedColoring: true
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: mothbeetlehorn2
+
+- type: marking
+  id: ADTMothBiggerEyes
+  bodyPart: Eyes
+  coloring:
+    default:
+      type:
+        !type:EyeColoring
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: mothbiggereyes
+
+- type: marking
+  id: ADTMothSnoth
+  bodyPart: Tail
+  forcedColoring: false
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: snoth1
+  - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi 
+    state: snoth2

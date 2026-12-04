@@ -4,10 +4,12 @@
   id: Ipc
   limits:
     enum.HumanoidVisualLayers.Hair:
-      limit: 0
+      limit: 2
+      onlyGroupWhitelisted: false
       required: false
     enum.HumanoidVisualLayers.FacialHair:
-      limit: 0
+      limit: 2
+      onlyGroupWhitelisted: false
       required: false
     enum.HumanoidVisualLayers.Chest:
       limit: 2

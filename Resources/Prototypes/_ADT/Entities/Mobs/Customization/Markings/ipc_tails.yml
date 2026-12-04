@@ -1,0 +1,41 @@
+- type: marking
+  id: ADTIPCTailHydra
+  bodyPart: Tail
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_tails.rsi
+      state: ipc_tail_hydra_prime
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_tails.rsi
+      state: ipc_tail_hydra_second
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_tails.rsi
+      state: ipc_tail_hydra_third
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_tails.rsi
+      state: ipc_tail_hydra_fourth
+
+- type: marking
+  id: ADTIPCTailOctopus
+  bodyPart: Tail
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_tails.rsi
+      state: ipc_tail_octopus
+
+- type: marking
+  id: ADTIPCTailFox
+  bodyPart: Tail
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_tails.rsi
+      state: ipc_tail_fox_prime
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_tails.rsi
+      state: ipc_tail_fox_second
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_tails.rsi
+      state: ipc_tail_fox_third
+
+- type: marking
+  id: ADTIPCTailFork
+  bodyPart: Tail
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_tails.rsi
+      state: ipc_tail_fork_prime
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_tails.rsi
+      state: ipc_tail_fork_second
+    - sprite: _ADT/Mobs/Customization/Ipc/ipc_tails.rsi
+      state: ipc_tail_fork_third

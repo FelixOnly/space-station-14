@@ -109,36 +109,6 @@
 
 # LLeg
 
-# UndergarmentBottom
-
-- type: marking
-  id: UnderwearLowridersR
-  bodyPart: UndergarmentBottom
-  groupWhitelist: [ Reptilian ]
-  coloring:
-    default:
-      type:
-        !type:SimpleColoring
-        color: "#FFFFFF"
-  sprites:
-  - sprite: _CD/Mobs/Customization/Reptilian/undergarmentbottom.rsi
-    state: lowriders
-
-- type: marking
-  id: UnderwearTangaR
-  bodyPart: UndergarmentBottom
-  groupWhitelist: [ Reptilian ]
-  coloring:
-    default:
-      type:
-        !type:SimpleColoring
-        color: "#FFFFFF"
-  sprites:
-  - sprite: _CD/Mobs/Customization/Reptilian/undergarmentbottom.rsi
-    state: tanga
-
-# UndergarmentTop
-
 # LFoot
 
 # RFoot

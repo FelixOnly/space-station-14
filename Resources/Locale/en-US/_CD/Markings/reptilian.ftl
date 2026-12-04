@@ -57,16 +57,6 @@ marking-BadMoltLArm-badmolt = Scar (Bad Molt L)
 
 # LLeg
 
-# UndergarmentBottom
-
-marking-UnderwearLowridersR = Lowriders
-marking-UnderwearLowridersR-lowriders = Underwear
-
-marking-UnderwearTangaR = Tanga
-marking-UnderwearTangaR-tanga = Underwear
-
-# UndergarmentTop
-
 # LFoot
 
 # RFoot

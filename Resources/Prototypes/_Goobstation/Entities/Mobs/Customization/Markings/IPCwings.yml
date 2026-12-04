@@ -1,0 +1,22 @@
+﻿# Ported from Goob-station-Master (Resources\Prototypes\_Goobstation\Entities\Mobs\Customization\Markings\IPCwings.yml)
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: WingsRoboticMerciful
+  bodyPart: Tail
+  groupWhitelist: [Ipc]
+  sprites:
+    - sprite: _Goobstation/Mobs/Customization/IPCwings.rsi
+      state: merciful_base
+    - sprite: _Goobstation/Mobs/Customization/IPCwings.rsi
+      state: merciful_light
+
+- type: marking
+  id: WingsMinimalistic
+  bodyPart: Tail
+  groupWhitelist: [Ipc]
+  sprites:
+    - sprite: _Goobstation/Mobs/Customization/IPCwings32.rsi
+      state: minimalistic_base
+    - sprite: _Goobstation/Mobs/Customization/IPCwings32.rsi
+      state: minimalistic_light
