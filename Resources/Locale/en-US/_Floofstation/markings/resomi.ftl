@@ -19,3 +19,7 @@ marking-ResomiTail = Resomi tail
 marking-ResomiTail-tail = Resomi tail
 marking-ResomiTailFeathers = Tail feathers
 marking-ResomiTailFeathers-tail_feathers = Tail feathers
+marking-ResomiFeathersBig-tail = Resomi Feathers Big
+marking-ResomiFeathersBig-resomibigtail = Resomi Feathers Big
+marking-ResomiEars-resomi_ears = Resomi Ears
+marking-ResomiFluffyChest-resomifluffchest = Resomi Fluffy Chest

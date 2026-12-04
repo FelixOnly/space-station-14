@@ -327,3 +327,7 @@ marking-ADTVulpkaninTongueFast = Язык собаки (Быстрый)
 marking-ADTVulpkaninTongueFast-vulpkanin_breath_tongue_fast = Язык
 marking-ADTVulpkaninTongueSlow = Язык собаки (медленный)
 marking-ADTVulpkaninTongueSlow-vulpkanin_breath_tongue_slow = Язык
+marking-ADTVulpkanintail1Animated = ADTVulpkanintail1Animated
+marking-ADTVulpkanintail2Animated = ADTVulpkanintail2Animated
+marking-ADTVulpkanintailAllAnimated = ADTVulpkanintailAllAnimated
+marking-ADTVulpTailFluffyAnimated = ADTVulpTailFluffyAnimated

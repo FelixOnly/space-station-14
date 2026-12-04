@@ -1,0 +1,267 @@
+# Ported from Impstation
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: DwarfConstellationRFoot
+  bodyPart: RFoot
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/rfoot.rsi
+    state: constellation
+  shader: unshaded
+
+# LHand
+
+- type: marking
+  id: DwarfConstellationRLeg
+  bodyPart: RLeg
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/rleg.rsi
+    state: constellation
+  shader: unshaded
+
+# LLeg
+
+- type: marking
+  id: DwarfMarkBear
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/chest.rsi
+    state: markbear
+  shader: unshaded
+
+- type: marking
+  id: DwarfConstellationHead
+  bodyPart: Head
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/head.rsi
+    state: constellation
+  shader: unshaded
+
+- type: marking
+  id: DwarfConstellationLFoot
+  bodyPart: LFoot
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/lfoot.rsi
+    state: constellation
+  shader: unshaded
+
+# RFoot
+
+- type: marking
+  id: DwarfConstellationRArm
+  bodyPart: RArm
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/rarm.rsi
+    state: constellation
+  shader: unshaded
+
+# LArm
+
+- type: marking
+  id: DwarfConstellationLHand
+  bodyPart: LHand
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/lhand.rsi
+    state: constellation
+  shader: unshaded
+
+- type: marking
+  id: DwarfConstellationLLeg
+  bodyPart: LLeg
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/lleg.rsi
+    state: constellation
+  shader: unshaded
+
+# UndergarmentBottom
+
+# UndergarmentTop
+
+# LFoot
+
+- type: marking
+  id: DwarfConstellationChest
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/chest.rsi
+    state: constellation
+  shader: unshaded
+
+- type: marking
+  id: DwarfTattooShootingStar
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/chest.rsi
+    state: shootingstar
+  shader: unshaded
+
+# Head
+
+- type: marking
+  id: DwarfHeadGlow
+  bodyPart: Head
+  forcedColoring: true
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/head.rsi
+    state: glow
+  shader: unshaded
+
+
+# Snout
+
+# Eyes
+
+# RArm
+
+- type: marking
+  id: DwarfMarkCobra
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/chest.rsi
+    state: markcobra
+  shader: unshaded
+
+- type: marking
+  id: DwarfBearCheeks
+  bodyPart: Head
+  forcedColoring: true
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/head.rsi
+    state: bearcheeks
+  shader: unshaded
+
+- type: marking
+  id: DwarfConstellationRHand
+  bodyPart: RHand
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/rhand.rsi
+    state: constellation
+  shader: unshaded
+
+- type: marking
+  id: DwarfMarkKangarooLHand
+  bodyPart: LHand
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/lhand.rsi
+    state: markkangaroo
+  shader: unshaded
+
+# RHand
+
+- type: marking
+  id: DwarfMarkKangarooRHand
+  bodyPart: RHand
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/rhand.rsi
+    state: markkangaroo
+  shader: unshaded
+
+# FacialHair
+
+# Hair
+
+# HeadSide
+
+# HeadTop
+
+# Tail
+
+# RArmExtension
+
+- type: marking
+  id: DwarfConstellationLArm
+  bodyPart: LArm
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/larm.rsi
+    state: constellation
+  shader: unshaded
+
+# RLeg
+
+- type: marking
+  id: DwarfMarkSpider
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Dwarf/chest.rsi
+    state: markspider
+  shader: unshaded

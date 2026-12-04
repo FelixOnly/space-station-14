@@ -82,3 +82,5 @@ marking-ADTScarsVoxSlashRightHead-slash_r_head = Разрез, справа
 marking-ADTScarsVoxSlashRightHead = Разрез, справа
 marking-ADTScarsVoxClawTorso-claw_torso = Шрам от когтя
 marking-ADTScarsVoxClawTorso = Шрам от когтя
+marking-ADTVoxFootSpinesLeft = ADTVoxFootSpinesLeft
+marking-ADTVoxFootSpinesRight = ADTVoxFootSpinesRight

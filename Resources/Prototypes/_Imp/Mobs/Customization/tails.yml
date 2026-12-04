@@ -1,0 +1,15 @@
+# Ported from Impstation
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: TailSnailLizard
+  bodyPart: Tail
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Reptilian/tail.rsi
+    state: snizard1
+  - sprite: _Impstation/Mobs/Customization/Reptilian/tail.rsi
+    state: snizard2
+  - sprite: _Impstation/Mobs/Customization/Reptilian/tail.rsi
+    state: snizard3
+
+# RArmExtension

@@ -195,3 +195,4 @@ marking-FeroxiTwoToneTailAndDorsal = Two Tone Tail and Dorsal
 marking-FeroxiTwoToneTailAndDorsal-feroxi-dorsal = Base Dorsal
 marking-FeroxiTwoToneTailAndDorsal-feroxi-tail = Base Tail
 marking-FeroxiTwoToneTailAndDorsal-feroxi-tail-under = Under Tail
+marking-FeroxiSnoutCountershading-feroxi-snout-countershading = Feroxi Snout Countershading

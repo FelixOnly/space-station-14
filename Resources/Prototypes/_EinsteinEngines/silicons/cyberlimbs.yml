@@ -1,0 +1,880 @@
+# Ported from Einstein Engines
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: MobIPCLHandDefault
+  bodyPart: LHand
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/IPC/parts.rsi
+    state: l_hand
+
+#LFoot
+
+- type: marking
+  id: CyberLimbsMarkingWardtakahashiHeadAlt
+  bodyPart: Head
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/wardtakahashi/wardtakahashi_main.rsi
+    state: head
+
+- type: marking
+  id: CyberLimbsMarkingWardtakahashiRFoot
+  bodyPart: RFoot
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/wardtakahashi/wardtakahashi_main.rsi
+    state: r_foot
+
+- type: marking
+  id: CyberLimbsMarkingMorpheusLLeg
+  bodyPart: LLeg
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/morpheus/morpheus_main.rsi
+    state: l_leg
+
+- type: marking
+  id: CyberLimbsMarkingBishopHead
+  bodyPart: Head
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_monitor.rsi
+    state: head
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_monitor.rsi
+    state: head-2
+
+- type: marking
+  id: CyberLimbsMarkingXionHead
+  bodyPart: Head
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_monitor.rsi
+    state: head-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_monitor.rsi
+    state: head-2
+
+- type: marking
+  id: CyberLimbsMarkingShellguardRLeg
+  bodyPart: RLeg
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: r_leg-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: r_leg-2
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosRLeg
+  bodyPart: RLeg
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: r_leg-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: r_leg-2
+
+- type: marking
+  id: CyberLimbsMarkingBishopLLeg
+  bodyPart: LLeg
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_main.rsi
+    state: l_leg-primary
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_main.rsi
+    state: l_leg-secondary
+
+- type: marking
+  id: CyberLimbsMarkingBishopLHand
+  bodyPart: LHand
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_main.rsi
+    state: l_hand
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosRHand
+  bodyPart: RHand
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: r_hand-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: r_hand-2
+
+- type: marking
+  id: CyberLimbsMarkingWardtakahashiHead
+  bodyPart: Head
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/wardtakahashi/wardtakahashi_monitor.rsi
+    state: head
+
+- type: marking
+  id: CyberLimbsMarkingShellguardRArm
+  bodyPart: RArm
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: r_arm-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: r_arm-2
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosLLeg
+  bodyPart: LLeg
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: l_leg-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: l_leg-2
+
+- type: marking
+  id: CyberLimbsMarkingXionLFoot
+  bodyPart: LFoot
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: l_foot-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: l_foot-2
+
+- type: marking
+  id: CyberLimbsMarkingXionLArm
+  bodyPart: LArm
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: l_arm-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: l_arm-2
+
+- type: marking
+  id: CyberLimbsMarkingBishopChest
+  bodyPart: Chest
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_main.rsi
+    state: torso-primary
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_main.rsi
+    state: torso-secondary
+
+- type: marking
+  id: CyberLimbsMarkingZenghuRArm
+  bodyPart: RArm
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: r_arm-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: r_arm-2
+
+- type: marking
+  id: CyberLimbsMarkingZenghuRFoot
+  bodyPart: RFoot
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: r_foot-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: r_foot-2
+
+- type: marking
+  id: CyberLimbsMarkingMorpheusLFoot
+  bodyPart: LFoot
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/morpheus/morpheus_main.rsi
+    state: l_foot
+
+- type: marking
+  id: CyberLimbsMarkingShellguardLHand
+  bodyPart: LHand
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: l_hand-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: l_hand-2
+
+- type: marking
+  id: CyberLimbsMarkingShellguardLArm
+  bodyPart: LArm
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: l_arm-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: l_arm-2
+
+- type: marking
+  id: CyberLimbsMarkingBishopLFoot
+  bodyPart: LFoot
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_main.rsi
+    state: l_foot
+
+- type: marking
+  id: CyberLimbsMarkingWardtakahashiRArm
+  bodyPart: RArm
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/wardtakahashi/wardtakahashi_main.rsi
+    state: r_arm
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosLArm
+  bodyPart: LArm
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: l_arm-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: l_arm-2
+
+- type: marking
+  id: CyberLimbsMarkingMorpheusHeadAlt
+  bodyPart: Head
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/morpheus/morpheus_alt1.rsi
+    state: head
+
+- type: marking
+  id: CyberLimbsMarkingShellguardChest
+  bodyPart: Chest
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: torso-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: torso-2
+
+- type: marking
+  id: CyberLimbsMarkingXionRLeg
+  bodyPart: RLeg
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: r_leg-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: r_leg-2
+
+- type: marking
+  id: CyberLimbsMarkingZenghuRLeg
+  bodyPart: RLeg
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: r_leg-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: r_leg-2
+
+- type: marking
+  id: CyberLimbsMarkingXionRHand
+  bodyPart: RHand
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: r_hand-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: r_hand-2
+
+- type: marking
+  id: CyberLimbsMarkingShellguardHead
+  bodyPart: Head
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_monitor.rsi
+    state: head-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_monitor.rsi
+    state: head-2
+
+- type: marking
+  id: CyberLimbsMarkingZenghuLHand
+  bodyPart: LHand
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: l_hand-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: l_hand-2
+
+- type: marking
+  id: CyberLimbsMarkingZenghuLLeg
+  bodyPart: LLeg
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: l_leg-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: l_leg-2
+
+- type: marking
+  id: CyberLimbsMarkingXionRFoot
+  bodyPart: RFoot
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: r_foot-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: r_foot-2
+
+- type: marking
+  id: MobIPCRFootDefault
+  bodyPart: RFoot
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/IPC/parts.rsi
+    state: r_foot
+
+- type: marking
+  id: CyberLimbsMarkingWardtakahashiLLeg
+  bodyPart: LLeg
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/wardtakahashi/wardtakahashi_main.rsi
+    state: l_leg
+
+- type: marking
+  id: CyberLimbsMarkingZenghuLFoot
+  bodyPart: LFoot
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: l_foot-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: l_foot-2
+
+- type: marking
+  id: CyberLimbsMarkingZenghuChest
+  bodyPart: Chest
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: torso-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: torso-2
+
+- type: marking
+  id: CyberLimbsMarkingWardtakahashiLArm
+  bodyPart: LArm
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/wardtakahashi/wardtakahashi_main.rsi
+    state: l_arm
+
+- type: marking
+  id: CyberLimbsMarkingMorpheusHead
+  bodyPart: Head
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/morpheus/morpheus_main.rsi
+    state: head
+
+- type: marking
+  id: CyberLimbsMarkingZenghuRHand
+  bodyPart: RHand
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: r_hand-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: r_hand-2
+
+- type: marking
+  id: MobIPCLLegDefault
+  bodyPart: LLeg
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/IPC/parts.rsi
+    state: l_leg
+
+# Left Arm
+
+- type: marking
+  id: CyberLimbsMarkingXionHeadAlt
+  bodyPart: Head
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_alt1.rsi
+    state: head-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_alt1.rsi
+    state: head-2
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosChest
+  bodyPart: Chest
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: torso-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: torso-2
+
+- type: marking
+  id: CyberLimbsMarkingMorpheusChest
+  bodyPart: Chest
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/morpheus/morpheus_main.rsi
+    state: torso
+
+- type: marking
+  id: MobIPCLFootDefault
+  bodyPart: LFoot
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/IPC/parts.rsi
+    state: l_foot
+
+#RLeg
+
+- type: marking
+  id: CyberLimbsMarkingMorpheusLHand
+  bodyPart: LHand
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/morpheus/morpheus_main.rsi
+    state: l_hand
+
+- type: marking
+  id: CyberLimbsMarkingBishopHeadAlt1
+  bodyPart: Head
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_alt1.rsi
+    state: head
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosHeadAlt
+  bodyPart: Head
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_alt1.rsi
+    state: head-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_alt1.rsi
+    state: head-2
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_alt1.rsi
+    state: head-3
+
+- type: marking
+  id: CyberLimbsMarkingMorpheusRFoot
+  bodyPart: RFoot
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/morpheus/morpheus_main.rsi
+    state: r_foot
+
+- type: marking
+  id: CyberLimbsMarkingBishopHeadAlt
+  bodyPart: Head
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_main.rsi
+    state: head
+
+- type: marking
+  id: CyberLimbsMarkingXionLHand
+  bodyPart: LHand
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: l_hand-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: l_hand-2
+
+- type: marking
+  id: CyberLimbsMarkingShellguardRHand
+  bodyPart: RHand
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: r_hand-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: r_hand-2
+
+- type: marking
+  id: MobIPCRLegDefault
+  bodyPart: RLeg
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/IPC/parts.rsi
+    state: r_leg
+
+#RArm
+
+- type: marking
+  id: CyberLimbsMarkingWardtakahashiRHand
+  bodyPart: RHand
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/wardtakahashi/wardtakahashi_main.rsi
+    state: r_hand
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosRArm
+  bodyPart: RArm
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: r_arm-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: r_arm-2
+
+- type: marking
+  id: CyberLimbsMarkingWardtakahashiChest
+  bodyPart: Chest
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/wardtakahashi/wardtakahashi_main.rsi
+    state: torso
+
+- type: marking
+  id: MobIPCRHandDefault
+  bodyPart: RHand
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/IPC/parts.rsi
+    state: r_hand
+
+#RFoot
+
+- type: marking
+  id: CyberLimbsMarkingMorpheusRLeg
+  bodyPart: RLeg
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/morpheus/morpheus_main.rsi
+    state: r_leg
+
+- type: marking
+  id: CyberLimbsMarkingMorpheusRHand
+  bodyPart: RHand
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/morpheus/morpheus_main.rsi
+    state: r_hand
+
+- type: marking
+  id: CyberLimbsMarkingBishopRLeg
+  bodyPart: RLeg
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_main.rsi
+    state: r_leg-primary
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_main.rsi
+    state: r_leg-secondary
+
+- type: marking
+  id: CyberLimbsMarkingMorpheusLArm
+  bodyPart: LArm
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/morpheus/morpheus_main.rsi
+    state: l_arm
+
+- type: marking
+  id: MobIPCChestFemaleDefault
+  bodyPart: Chest
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/IPC/parts.rsi
+    state: chest_f
+
+# Groin
+
+- type: marking
+  id: CyberLimbsMarkingMorpheusRArm
+  bodyPart: RArm
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/morpheus/morpheus_main.rsi
+    state: r_arm
+
+- type: marking
+  id: CyberLimbsMarkingWardtakahashiRLeg
+  bodyPart: RLeg
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/wardtakahashi/wardtakahashi_main.rsi
+    state: r_leg
+
+- type: marking
+  id: CyberLimbsMarkingZenghuLArm
+  bodyPart: LArm
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: l_arm-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: l_arm-2
+
+- type: marking
+  id: CyberLimbsMarkingShellguardRFoot
+  bodyPart: RFoot
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: r_foot-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: r_foot-2
+
+- type: marking
+  id: MobIPCRArmDefault
+  bodyPart: RArm
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/IPC/parts.rsi
+    state: r_arm
+
+#RHand
+
+- type: marking
+  id: CyberLimbsMarkingXionRArm
+  bodyPart: RArm
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: r_arm-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: r_arm-2
+
+- type: marking
+  id: CyberLimbsMarkingWardtakahashiLFoot
+  bodyPart: LFoot
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/wardtakahashi/wardtakahashi_main.rsi
+    state: l_foot
+
+- type: marking
+  id: CyberLimbsMarkingWardtakahashiLHand
+  bodyPart: LHand
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/wardtakahashi/wardtakahashi_main.rsi
+    state: l_hand
+
+- type: marking
+  id: MobIPCLArmDefault
+  bodyPart: LArm
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/IPC/parts.rsi
+    state: l_arm
+
+#LHand
+
+- type: marking
+  id: CyberLimbsMarkingShellguardHeadAlt
+  bodyPart: Head
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_alt1.rsi
+    state: head-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_alt1.rsi
+    state: head-2
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosLFoot
+  bodyPart: LFoot
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: l_foot-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: l_foot-2
+
+- type: marking
+  id: CyberLimbsMarkingBishopRArm
+  bodyPart: RArm
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_main.rsi
+    state: r_arm-primary
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_main.rsi
+    state: r_arm-secondary
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_main.rsi
+    state: r_arm-tertiary
+
+- type: marking
+  id: CyberLimbsMarkingXionLLeg
+  bodyPart: LLeg
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: l_leg-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: l_leg-2
+
+- type: marking
+  id: CyberLimbsMarkingBishopRFoot
+  bodyPart: RFoot
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_main.rsi
+    state: r_foot
+
+- type: marking
+  id: CyberLimbsMarkingShellguardLFoot
+  bodyPart: LFoot
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: l_foot-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: l_foot-2
+
+- type: marking
+  id: MobIPCHeadDefault
+  bodyPart: Head
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/IPC/parts.rsi
+    state: head_m
+
+# Torso
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosLHand
+  bodyPart: LHand
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: l_hand-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: l_hand-2
+
+- type: marking
+  id: CyberLimbsMarkingBishopRHand
+  bodyPart: RHand
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_main.rsi
+    state: r_hand
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosHead
+  bodyPart: Head
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_monitor.rsi
+    state: head-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_monitor.rsi
+    state: head-2
+
+- type: marking
+  id: CyberLimbsMarkingHesphiastosRFoot
+  bodyPart: RFoot
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: r_foot-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/hesphiastos/hesphiastos_main.rsi
+    state: r_foot-2
+
+- type: marking
+  id: CyberLimbsMarkingBishopLArm
+  bodyPart: LArm
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_main.rsi
+    state: l_arm-primary
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_main.rsi
+    state: l_arm-secondary
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/bishop/bishop_main.rsi
+    state: l_arm-tertiary
+
+- type: marking
+  id: CyberLimbsMarkingXionChest
+  bodyPart: Chest
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: torso-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/xion/xion_main.rsi
+    state: torso-2
+
+- type: marking
+  id: CyberLimbsMarkingShellguardLLeg
+  bodyPart: LLeg
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: l_leg-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/shellguard/shellguard_main.rsi
+    state: l_leg-2
+
+- type: marking
+  id: MobIPCChestDefault
+  bodyPart: Chest
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/IPC/parts.rsi
+    state: chest_m
+
+- type: marking
+  id: CyberLimbsMarkingZenghuHead
+  bodyPart: Head
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: head-1
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/zenghu/zenghu_main.rsi
+    state: head-2
+
+- type: marking
+  id: CyberLimbsMarkingWardtakahashiHeadAlt1
+  bodyPart: Head
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/Cybernetics/wardtakahashi/wardtakahashi_alt1.rsi
+    state: head

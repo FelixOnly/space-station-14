@@ -1,0 +1,18 @@
+# Ported from Einstein Engines
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: MobIPCGroinDefault
+  bodyPart: Groin
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/IPC/parts.rsi
+    state: groin_m
+
+- type: marking
+  id: MobIPCGroinFemaleDefault
+  bodyPart: Groin
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Species/IPC/parts.rsi
+    state: groin_f
+
+# Left Leg

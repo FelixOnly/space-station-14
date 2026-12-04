@@ -1,0 +1,14 @@
+# Ported from CorvaxGoob
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: GauzeBandagedHead
+  bodyPart: Head
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _CorvaxGoob/Mobs/Customization/gauze.rsi
+    state: bandagedhead

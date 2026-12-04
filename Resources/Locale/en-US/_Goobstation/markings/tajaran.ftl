@@ -65,3 +65,5 @@ marking-TajaranTorsoCrest = Chest Fur (Crest)
 marking-TajaranTorsoCrest-crest = Fur
 marking-TajaranTorsoFullBelly = Chest Fur (Full)
 marking-TajaranTorsoFullBelly-fullbelly = Fur
+marking-TajaranTailAnimated = Tajaran Tail Animated
+marking-TajaranTailAnimated-tail_anim = Tajaran Tail Animated

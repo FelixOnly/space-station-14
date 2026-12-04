@@ -1,0 +1,27 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+marking-bubble = bubble
+marking-FadingStars = FadingStars
+marking-fishbowl = fishbowl
+marking-fizz = fizz
+marking-SlimeBonearmleft = SlimeBonearmleft
+marking-SlimeBonearmright = SlimeBonearmright
+marking-SlimeBonechest = SlimeBonechest
+marking-SlimeBonefootleft = SlimeBonefootleft
+marking-SlimeBonefootright = SlimeBonefootright
+marking-SlimeBonehandleft = SlimeBonehandleft
+marking-SlimeBonehandright = SlimeBonehandright
+marking-SlimeBonehead = SlimeBonehead
+marking-SlimeBonelegleft = SlimeBonelegleft
+marking-SlimeBonelegright = SlimeBonelegright
+marking-SlimeBrain = SlimeBrain
+marking-SlimeCore = SlimeCore
+marking-SlimeCoreGlowing = SlimeCoreGlowing
+marking-SlimeEyeglow = SlimeEyeglow
+marking-SlimeEyesCyclops = SlimeEyesCyclops
+marking-SlimeEyesCyclopsGlowing = SlimeEyesCyclopsGlowing
+marking-SlimeEyesDroopy = SlimeEyesDroopy
+marking-SlimeEyesDroopyGlowing = SlimeEyesDroopyGlowing
+marking-SlimeLungs = SlimeLungs
+marking-SlimeMouth = SlimeMouth
+marking-SlimeNose = SlimeNose

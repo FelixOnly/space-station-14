@@ -65,3 +65,4 @@ marking-HarpyWingTipsClassic-harpy_wingtip_2 = Feathertips
 marking-HarpyWingUndertoneClassic = Classic Wings with Undertone
 marking-HarpyWingUndertoneClassic-harpy_undertone_1 = Front
 marking-HarpyWingUndertoneClassic-harpy_undertone_2 = Back
+marking-HarpyTailSwallow-swallow_tail = Harpy Tail Swallow

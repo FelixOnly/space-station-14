@@ -130,3 +130,6 @@ marking-RodentiaTailSquirrel-squirrel = Tail
 marking-RodentiaTailSquirrelBicolor = Tail - Squirrel, Two-tone
 marking-RodentiaTailSquirrelBicolor-squirrel = Tail
 marking-RodentiaTailSquirrelBicolor-squirrel_overlay = Secondary
+marking-RodentiaHeadTopEarDefault-mouse = Rodentia Head Top Ear Default
+marking-RodentiaHeadTopEarDefault-mouse_overlay = Rodentia Head Top Ear Default
+marking-RodentiaTailDefault-mouse = Rodentia Tail Default

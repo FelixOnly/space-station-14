@@ -1,0 +1,32 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+marking-ADTIPCAntennaTv = ADTIPC Antenna Tv
+marking-ADTIPCAntennaTv-ipc_antenna_tv = ADTIPC Antenna Tv
+marking-ADTIPCAntennaTesla = ADTIPC Antenna Tesla
+marking-ADTIPCAntennaTesla-ipc_antenna_tesla = ADTIPC Antenna Tesla
+marking-ADTIPCAntennaCyberhead = ADTIPC Antenna Cyberhead
+marking-ADTIPCAntennaCyberhead-ipc_antenna_cyberhead = ADTIPC Antenna Cyberhead
+marking-ADTIPCAntennaAntlers = ADTIPC Antenna Antlers
+marking-ADTIPCAntennaAntlers-ipc_antenna_antlers = ADTIPC Antenna Antlers
+marking-ADTIPCAntennaDroneeyes = ADTIPC Antenna Droneeyes
+marking-ADTIPCAntennaDroneeyes-ipc_antenna_droneeyes = ADTIPC Antenna Droneeyes
+marking-ADTIPCAntennaCrowned = ADTIPC Antenna Crowned
+marking-ADTIPCAntennaCrowned-ipc_antenna_crowned = ADTIPC Antenna Crowned
+marking-ADTIPCAntennaTowers = ADTIPC Antenna Towers
+marking-ADTIPCAntennaTowers-ipc_antenna_towers = ADTIPC Antenna Towers
+marking-ADTIPCAntennaDuality = ADTIPC Antenna Duality
+marking-ADTIPCAntennaDuality-ipc_antenna_duality = ADTIPC Antenna Duality
+marking-ADTIPCAntennaHoloaura = ADTIPC Antenna Holoaura
+marking-ADTIPCAntennaHoloaura-ipc_antenna_holo_aura = ADTIPC Antenna Holoaura
+marking-ADTIPCAntennaWireless = ADTIPC Antenna Wireless
+marking-ADTIPCAntennaWireless-ipc_antenna_wireless_connection = ADTIPC Antenna Wireless
+marking-ADTIPCAntennaSmallEye = ADTIPC Antenna Small Eye
+marking-ADTIPCAntennaSmallEye-ipc_antenna_eye = ADTIPC Antenna Small Eye
+marking-ADTIPCAntennaModule = ADTIPC Antenna Module
+marking-ADTIPCAntennaModule-ipc_antenna_module = ADTIPC Antenna Module
+marking-ADTIPCAntennaFox = ADTIPC Antenna Fox
+marking-ADTIPCAntennaFox-ipc_antenna_fox = ADTIPC Antenna Fox
+marking-ADTIPCAntennaCat = ADTIPC Antenna Cat
+marking-ADTIPCAntennaCat-ipc_antenna_cat = ADTIPC Antenna Cat
+marking-ADTIPCAntennaTvAlt = ADTIPC Antenna Tv Alt
+marking-ADTIPCAntennaTvAlt-ipc_antenna_tvalt = ADTIPC Antenna Tv Alt

@@ -222,3 +222,6 @@ marking-ADTTajaranTongueBreathFast = Язык тахипноэ (Быстрый)
 marking-ADTTajaranTongueBreathFast-tajaran_cat_tongue_breath_fast = Язык
 marking-ADTTajaranTongueBreathSlow = Язык тахипноэ (медленный)
 marking-ADTTajaranTongueBreathSlow-tajaran_cat_tongue_breath_slow = Язык
+marking-HeadSmile = HeadSmile
+marking-TailColorAnimated = TailColorAnimated
+marking-TailFluffyAnimated = TailFluffyAnimated

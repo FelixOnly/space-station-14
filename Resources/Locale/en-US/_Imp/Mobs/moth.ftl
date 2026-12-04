@@ -241,4 +241,5 @@ marking-WingsDragonfly-dragonfly3 = Tail
 
 marking-WingsLanternfly = Wings (Lanternfly)
 marking-WingsLanternfly-lanternfly = Wings
-
+marking-MothFireflyOverlay-firefly_secondary_behind = Moth Firefly Overlay
+marking-MothFireflyOverlay-firefly_secondary_front = Moth Firefly Overlay

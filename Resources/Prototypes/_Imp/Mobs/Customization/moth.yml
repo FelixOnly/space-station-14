@@ -663,3 +663,16 @@
   - sprite: _Impstation/Mobs/Customization/Moth/tail.rsi
     state: lanternfly
 
+- type: marking
+  id: MothFireflyOverlay
+  bodyPart: Tail
+  layering:
+    firefly_secondary_behind: TailBehind
+    firefly_secondary_front: TailBehindBackpack
+  colorLinks:
+    firefly_secondary_behind: firefly_secondary_front
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Moth/taillayers.rsi
+    state: firefly_secondary_behind
+  - sprite: _Impstation/Mobs/Customization/Moth/taillayers.rsi
+    state: firefly_secondary_front

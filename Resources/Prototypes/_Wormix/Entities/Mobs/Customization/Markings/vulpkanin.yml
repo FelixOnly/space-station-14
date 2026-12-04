@@ -1,0 +1,29 @@
+# Ported from Wormix
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: VulpTailTipAnimated # WormixWagging
+  bodyPart: Tail
+  sprites:
+    - sprite: _Wormix/Mobs/Customization/Vulpkanin/tail_markings.rsi #Wormix Retexture
+      state: vulp-wagging
+    - sprite: _Wormix/Mobs/Customization/Vulpkanin/tail_markings.rsi #Wormix Retexture
+      state: vulp-wagging-tip
+
+- type: marking
+  id: VulpTailAnimated # WormixWagging
+  bodyPart: Tail
+  sprites:
+    - sprite: _Wormix/Mobs/Customization/Vulpkanin/tail_markings.rsi #Wormix Retexture
+      state: vulp-wagging
+    - sprite: _Wormix/Mobs/Customization/Vulpkanin/tail_markings.rsi #Wormix Retexture
+      state: vulp-wagging-tip #fade
+
+- type: marking
+  id: VulpTailTip
+  bodyPart: Tail
+  sprites:
+    - sprite: _Wormix/Mobs/Customization/Vulpkanin/tail_markings.rsi #Wormix Retexture
+      state: vulp
+    - sprite: _Wormix/Mobs/Customization/Vulpkanin/tail_markings.rsi #Wormix Retexture
+      state: vulp-tip
