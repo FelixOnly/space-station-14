@@ -9,5 +9,8 @@
         <tabs:AudioTab Name="AudioTab" />
         <tabs:AccessibilityTab Name="AccessibilityTab" />
         <tabs:AdminOptionsTab Name="AdminOptionsTab" />
+        <!-- Wormix-Changes-start -->
+        <tabs:ChatsanPlusTab Name="ChatsanPlus" />
+        <!-- Wormix-Changes-end -->
     </TabContainer>
 </DefaultWindow>

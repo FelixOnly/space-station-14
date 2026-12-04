@@ -21,6 +21,9 @@ namespace Content.Client.Options.UI
             Tabs.SetTabTitle(3, Loc.GetString("ui-options-tab-audio"));
             Tabs.SetTabTitle(4, Loc.GetString("ui-options-tab-accessibility"));
             Tabs.SetTabTitle(5, Loc.GetString("ui-options-tab-admin"));
+            // Wormix-Changes-start
+            Tabs.SetTabTitle(6, Loc.GetString("ui-options-tab-chatsan"));
+            // Wormix-Changes-end
 
             UpdateTabs();
         }
@@ -35,6 +38,9 @@ namespace Content.Client.Options.UI
             AccessibilityTab.Control.ReloadValues();
             AudioTab.Control.ReloadValues();
             AdminOptionsTab.Control.ReloadValues();
+            // Wormix-Changes-start
+            ChatsanPlus.ReloadValues();
+            // Wormix-Changes-end
         }
     }
 }

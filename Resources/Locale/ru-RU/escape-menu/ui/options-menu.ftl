@@ -453,3 +453,13 @@ ui-options-admin-overlay-ghost-hide-distance = Расстояние от кур�
 
 ui-options-admin-strip-overlay-title = Оверлей обыска
 ui-options-admin-strip-overlay-setting = Показывать админ-вид обыска по умолчанию
+
+# ChatsanPlus tab
+ui-options-tab-chatsan = Сокращения
+ui-options-chatsan-search = Поиск
+ui-options-chatsan-hint = Ввод - личный ключ, который заменяется при выводе. Вывод - преобразованный текст, который увидят все.
+ui-options-chatsan-trigger = Ввод:
+ui-options-chatsan-output = Вывод:
+ui-options-chatsan-say = Рядом
+ui-options-chatsan-emote = Эмоция
+ui-options-chatsan-add = Добавить

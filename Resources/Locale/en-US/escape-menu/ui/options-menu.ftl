@@ -452,3 +452,13 @@ ui-options-admin-overlay-ghost-hide-distance = Ghost overlay hide range from mou
 
 ui-options-admin-strip-overlay-title = Strip Overlay
 ui-options-admin-strip-overlay-setting = Show strip overlay by default
+
+# ChatsanPlus tab
+ui-options-tab-chatsan = Chat shortcuts
+ui-options-chatsan-search = Search
+ui-options-chatsan-hint = Trigger - a personal key that gets replaced on output. Output - the converted text everyone will see.
+ui-options-chatsan-trigger = Trigger:
+ui-options-chatsan-output = Output:
+ui-options-chatsan-say = Say
+ui-options-chatsan-emote = Emote
+ui-options-chatsan-add = Add
