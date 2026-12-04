@@ -1,0 +1,14 @@
+marking-RobotAntennaAntlers = Antlers
+marking-RobotAntennaCrowned = Crowned
+marking-RobotAntennaCyberhead = Cyberhead
+marking-RobotAntennaDroneeyes = Drone Eyes
+marking-RobotAntennaTesla = Tesla
+marking-RobotAntennaTowers = Towers
+marking-RobotAntennaTv = Tv
+marking-RobotAntennaAntlers-ipc_antenna_antlers = Robot Antenna Antlers
+marking-RobotAntennaCyberhead-ipc_antenna_cyberhead = Robot Antenna Cyberhead
+marking-RobotAntennaDroneeyes-ipc_antenna_droneeyes = Robot Antenna Droneeyes
+marking-RobotAntennaTowers-ipc_antenna_towers = Robot Antenna Towers
+marking-RobotAntennaCrowned-ipc_antenna_crowned = Robot Antenna Crowned
+marking-RobotAntennaTv-ipc_antenna_tv = Robot Antenna Tv
+marking-RobotAntennaTesla-ipc_antenna_tesla = Robot Antenna Tesla

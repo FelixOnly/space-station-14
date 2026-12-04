@@ -1,0 +1,3 @@
+# Ported from Backmen
+clothing-head-security-flight-cap = пилотка службы безопасности
+clothing-head-security-flight-cap-desc = Пилотка персонала службы безопасности «Нанотрейзен», также используется её силами космической обороны. Двойной козырёк и эмблема НТ.

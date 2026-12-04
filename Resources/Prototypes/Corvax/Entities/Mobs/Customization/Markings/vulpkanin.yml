@@ -1,16 +1,4 @@
 - type: marking
-  id: PawSocks
-  # WL-changes-Start: TODO. Актуально до изменения порядка слоёв.
-  bodyPart: Socks
-  canBeDisplaced: false
-  # WL-changes-End
-  groupWhitelist: [Vulpkanin]
-  sponsorOnly: false # Corvax-Sponsors-&-WL-Change-False
-  sprites:
-    - sprite: Corvax/Mobs/Customization/vulpkanin.rsi
-      state: pawsocks
-
-- type: marking
   id: FoxTail
   bodyPart: Tail
   groupWhitelist: [Vulpkanin, Felinid, Android, Human] # WL-Changes: Vulp ears and tails for Felinid

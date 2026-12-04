@@ -1,0 +1,278 @@
+- type: marking
+  id: ADTVoxCocktail
+  bodyPart: Tail
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxcocktail1
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxcocktail2
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxcocktail3
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxcocktail4
+
+- type: marking
+  id: ADTVoxTailBalled
+  bodyPart: Tail
+  forcedColoring: true
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxtailballed
+
+- type: marking
+  id: ADTVoxTailSplit
+  bodyPart: Tail
+  forcedColoring: true
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxtailsplit
+
+- type: marking
+  id: ADTVoxTailStripes
+  bodyPart: Chest
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxtailstripes
+
+- type: marking
+  id: ADTVoxLArmProsthetic
+  bodyPart: LHand
+  forcedColoring: false
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#E4E4E4"
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxarmprostheticl
+
+- type: marking
+  id: ADTVoxRArmProsthetic
+  bodyPart: RHand
+  forcedColoring: false
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#E4E4E4"
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxarmprostheticr
+
+- type: marking
+  id: ADTVoxBeakColor
+  bodyPart: Snout
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxbeakcolor
+
+- type: marking
+  id: ADTVoxBeakSplit
+  bodyPart: Snout
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxbeaksplit1
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxbeaksplit2
+
+- type: marking
+  id: ADTVoxBeakTipped
+  bodyPart: Snout
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxbeaktipped
+
+- type: marking
+  id: ADTVoxChestPlumage
+  bodyPart: Chest
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxchestplumage
+
+- type: marking
+  id: ADTVoxFootSpinesLeft
+  bodyPart: LFoot
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxfootspines
+
+- type: marking
+  id: ADTVoxFootSpinesRight
+  bodyPart: RFoot
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxfootspines
+
+- type: marking
+  id: ADTVoxFootGradientLFoot
+  bodyPart: LFoot
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxfootgradientl1
+
+- type: marking
+  id: ADTVoxFootGradientRFoot
+  bodyPart: RFoot
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxfootgradientr1
+
+- type: marking
+  id: ADTVoxLegGradientLLeg
+  bodyPart: LLeg
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxfootgradientl2
+
+- type: marking
+  id: ADTVoxLegGradientRLeg
+  bodyPart: RLeg
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxfootgradientr2
+
+- type: marking
+  id: ADTVoxHandGradientRHand
+  bodyPart: RHand
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxhandgradientr1
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxhandgradientr2
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxhandgradientr3
+
+- type: marking
+  id: ADTVoxHandGradientLHand
+  bodyPart: LHand
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxhandgradientl1
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxhandgradientl2
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxhandgradientl3
+
+- type: marking
+  id: ADTVoxHeadGradient
+  bodyPart: Head
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxheadgradient1
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxheadgradient2
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxheadgradient3
+
+- type: marking
+  id: ADTVoxTailBell
+  bodyPart: Tail
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxtailbell1
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxtailbell2
+
+- type: marking
+  id: ADTVoxTailLantern
+  bodyPart: Tail
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxtaillantern
+  shader: unshaded
+
+- type: marking
+  id: ADTVoxTailSingleStripe
+  bodyPart: Chest
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxtailsinglestripe
+
+- type: marking
+  id: ADTVoxTailSmallPlume
+  bodyPart: Tail
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxtailsmallplume
+
+- type: marking
+  id: ADTVoxArmsStripesLHand
+  bodyPart: LArm
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxarmsstripesl
+
+- type: marking
+  id: ADTVoxArmsStripesRHand
+  bodyPart: RArm
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxarmsstripesr
+
+- type: marking
+  id: ADTVoxLegsStripesLLeg
+  bodyPart: LLeg
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxlegsstripesl
+
+- type: marking
+  id: ADTVoxLegsStripesRLeg
+  bodyPart: RLeg
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxlegsstripesr
+
+- type: marking
+  id: ADTVoxChains
+  bodyPart: Tail
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxchains
+
+- type: marking
+  id: ADTVoxSunAndMoon
+  bodyPart: Tail
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxsunandmoon
+
+- type: marking
+  id: ADTVoxCheeks
+  bodyPart: Head
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxcheeks
+
+- type: marking
+  id: ADTVoxBelly
+  bodyPart: Chest
+  forcedColoring: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: voxbelly

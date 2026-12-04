@@ -1,0 +1,28 @@
+# Ported from Impstation
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: TattooEyeLeftGlowy
+  bodyPart: Eyes
+  coloring:
+    default:
+      type:
+        !type:EyeColoring
+          negative: true
+  sprites:
+  - sprite: Mobs/Customization/tattoos.rsi
+    state: tattoo_eye_l
+  shader: unshaded
+
+- type: marking
+  id: TattooEyeRightGlowy
+  bodyPart: Eyes
+  coloring:
+    default:
+      type:
+        !type:EyeColoring
+          negative: true
+  sprites:
+  - sprite: Mobs/Customization/tattoos.rsi
+    state: tattoo_eye_r
+  shader: unshaded

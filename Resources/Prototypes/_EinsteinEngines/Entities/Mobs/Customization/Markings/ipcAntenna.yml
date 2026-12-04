@@ -1,0 +1,85 @@
+# Ported from Einstein Engines
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: RobotAntennaAntlers
+  bodyPart: HeadTop
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: _EinsteinEngines/Mobs/Customization/ipc_antenna.rsi
+      state: ipc_antenna_antlers
+
+- type: marking
+  id: RobotAntennaCyberhead
+  bodyPart: HeadTop
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: _EinsteinEngines/Mobs/Customization/ipc_antenna.rsi
+      state: ipc_antenna_cyberhead
+
+# - type: marking
+#   speciesRestriction: [IPC]
+#   id: RobotAntennaSidelights
+#   bodyPart: HeadTop
+#   markingCategory: HeadTop
+#   sprites:
+#     - sprite: _EinsteinEngines/Mobs/Customization/ipc_antenna.rsi
+#       state: ipc_antenna_sidelights
+
+- type: marking
+  id: RobotAntennaDroneeyes
+  bodyPart: HeadTop
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: _EinsteinEngines/Mobs/Customization/ipc_antenna.rsi
+      state: ipc_antenna_droneeyes
+
+- type: marking
+  id: RobotAntennaTowers
+  bodyPart: HeadTop
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: _EinsteinEngines/Mobs/Customization/ipc_antenna.rsi
+      state: ipc_antenna_towers
+
+- type: marking
+  id: RobotAntennaCrowned
+  bodyPart: HeadTop
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: _EinsteinEngines/Mobs/Customization/ipc_antenna.rsi
+      state: ipc_antenna_crowned
+
+- type: marking
+  id: RobotAntennaTv
+  bodyPart: HeadTop
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: _EinsteinEngines/Mobs/Customization/ipc_antenna.rsi
+      state: ipc_antenna_tv
+
+- type: marking
+  id: RobotAntennaTesla
+  bodyPart: HeadTop
+  #sponsorOnly: true # Wormix edit # CorvaxGoob-Sponsors
+  sprites:
+    - sprite: _EinsteinEngines/Mobs/Customization/ipc_antenna.rsi
+      state: ipc_antenna_tesla
+
+# - type: marking
+#   speciesRestriction: [IPC]
+#   id: RobotAntennaLightb
+#   bodyPart: HeadTop
+#   markingCategory: HeadTop
+#   sprites:
+#     - sprite: _EinsteinEngines/Mobs/Customization/ipc_antenna.rsi
+#       state: ipc_antenna_lightb
+
+# - type: marking
+#   speciesRestriction: [IPC]
+#   id: RobotAntennaLight
+#   bodyPart: HeadTop
+#   markingCategory: HeadTop
+#   sprites:
+#     - sprite: _EinsteinEngines/Mobs/Customization/ipc_antenna.rsi
+#       state: ipc_antenna_light

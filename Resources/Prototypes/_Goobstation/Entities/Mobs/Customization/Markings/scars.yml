@@ -1,0 +1,9 @@
+# Ported from Goob-station-Master
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: BodyScarr
+  bodyPart: Chest
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/scars.rsi
+    state: bodyscar_r

@@ -1,0 +1,23 @@
+# Ported from Einstein Engines
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: LesserShadowlingEyes
+  bodyPart: Eyes
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Customization/Shadow/lesser_eyes.rsi
+    state: lesser_eyes
+
+- type: marking
+  id: AbominationTorso
+  bodyPart: Chest
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Customization/Shadow/abomination_torso.rsi
+    state: abomination_torso
+
+- type: marking
+  id: AbominationHorns
+  bodyPart: HeadTop
+  sprites:
+  - sprite: _EinsteinEngines/Mobs/Customization/Shadow/abomination_horns.rsi
+    state: abomination_horns

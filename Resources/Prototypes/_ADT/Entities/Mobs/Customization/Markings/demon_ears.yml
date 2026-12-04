@@ -1,0 +1,23 @@
+- type: marking
+  id: DemonCowEars
+  bodyPart: HeadTop
+  #speciesRestriction: [Demon]
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Demon/custom.rsi
+    state: cow_ears
+
+- type: marking
+  id: DemonEars
+  bodyPart: HeadTop
+  #speciesRestriction: [Demon]
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Demon/custom.rsi
+    state: demon_ears
+
+- type: marking
+  id: DemonElfEars
+  bodyPart: HeadTop
+  #speciesRestriction: [Demon]
+  sprites:
+  - sprite: _ADT/Mobs/Customization/Demon/custom.rsi
+    state: ears_elf

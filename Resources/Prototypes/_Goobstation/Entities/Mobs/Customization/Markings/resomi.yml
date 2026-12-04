@@ -1,0 +1,17 @@
+# Ported from Goob-station-Master
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: ResomiEars
+  bodyPart: HeadTop
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Resomi/Resomi_headtop.rsi
+    state: resomi_ears
+# Resomi Chest
+
+- type: marking
+  id: ResomiFluffyChest
+  bodyPart: Tail
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/Resomi/Resomi_chest.rsi
+    state: resomifluffchest

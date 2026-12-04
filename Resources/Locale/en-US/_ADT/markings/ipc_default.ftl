@@ -1,0 +1,37 @@
+# SPDX-License-Identifier: AGPL-3.0-or-later
+
+marking-ADTIPCHeadDefault = ADTIPC Head Default
+marking-ADTIPCHeadDefault-head_prime = ADTIPC Head Default
+marking-ADTIPCHeadDefault-head_second = ADTIPC Head Default
+marking-ADTIPCChestDefault = ADTIPC Chest Default
+marking-ADTIPCChestDefault-chest_prime = ADTIPC Chest Default
+marking-ADTIPCChestDefault-chest_second = ADTIPC Chest Default
+marking-ADTIPCChestDefault-chest_third = ADTIPC Chest Default
+marking-ADTIPCLArmDefault = ADTIPCL Arm Default
+marking-ADTIPCLArmDefault-l_arm_prime = ADTIPCL Arm Default
+marking-ADTIPCLArmDefault-l_arm_second = ADTIPCL Arm Default
+marking-ADTIPCLArmDefault-l_arm_third = ADTIPCL Arm Default
+marking-ADTIPCRArmDefault = ADTIPCR Arm Default
+marking-ADTIPCRArmDefault-r_arm_prime = ADTIPCR Arm Default
+marking-ADTIPCRArmDefault-r_arm_second = ADTIPCR Arm Default
+marking-ADTIPCRArmDefault-r_arm_third = ADTIPCR Arm Default
+marking-ADTIPCLHandDefault = ADTIPCL Hand Default
+marking-ADTIPCLHandDefault-l_hand_prime = ADTIPCL Hand Default
+marking-ADTIPCLHandDefault-l_hand_second = ADTIPCL Hand Default
+marking-ADTIPCRHandDefault = ADTIPCR Hand Default
+marking-ADTIPCRHandDefault-r_hand_prime = ADTIPCR Hand Default
+marking-ADTIPCRHandDefault-r_hand_second = ADTIPCR Hand Default
+marking-ADTIPCLLegDefault = ADTIPCL Leg Default
+marking-ADTIPCLLegDefault-l_leg_prime = ADTIPCL Leg Default
+marking-ADTIPCLLegDefault-l_leg_second = ADTIPCL Leg Default
+marking-ADTIPCLLegDefault-l_leg_third = ADTIPCL Leg Default
+marking-ADTIPCRLegDefault = ADTIPCR Leg Default
+marking-ADTIPCRLegDefault-r_leg_prime = ADTIPCR Leg Default
+marking-ADTIPCRLegDefault-r_leg_second = ADTIPCR Leg Default
+marking-ADTIPCRLegDefault-r_leg_third = ADTIPCR Leg Default
+marking-ADTIPCLFootDefault = ADTIPCL Foot Default
+marking-ADTIPCLFootDefault-l_foot_prime = ADTIPCL Foot Default
+marking-ADTIPCLFootDefault-l_foot_second = ADTIPCL Foot Default
+marking-ADTIPCRFootDefault = ADTIPCR Foot Default
+marking-ADTIPCRFootDefault-r_foot_prime = ADTIPCR Foot Default
+marking-ADTIPCRFootDefault-r_foot_second = ADTIPCR Foot Default

@@ -4,24 +4,7 @@
 
 - type: markingsGroup
   id: Undergarments
-  limits:
-    enum.HumanoidVisualLayers.UndergarmentTop:
-      limit: 1
-      required: false
-      nudityDefault: [ UndergarmentTopTanktop ]
-    enum.HumanoidVisualLayers.UndergarmentBottom:
-      limit: 1
-      required: false
-      nudityDefault: [ UndergarmentBottomBoxers ]
-
-#WL-changes-start
-- type: markingsGroup
-  id: Socks
-  limits:
-    enum.HumanoidVisualLayers.Socks:
-      limit: 1
-      required: false
-#WL-changes-end
+  limits: {}
 
 - type: entity
   id: OrganBase

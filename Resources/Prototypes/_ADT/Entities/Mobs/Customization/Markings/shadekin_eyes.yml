@@ -1,0 +1,7 @@
+- type: marking
+  id: ScepticEyesShadekin
+  bodyPart: Eyes
+  forcedColoring: true
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Shadekin/shadekin_eyes.rsi
+      state: eyes_sceptic

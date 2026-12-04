@@ -14,10 +14,6 @@
 
 # LLeg
 
-# UndergarmentBottom
-
-# UndergarmentTop
-
 # LFoot
 
 # RFoot

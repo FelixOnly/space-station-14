@@ -1,0 +1,34 @@
+# Ported from Goob-station-Master
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: LizardTailAquaticAnimated
+  bodyPart: Tail
+  sprites:
+    - sprite: Mobs/Customization/reptilian_parts.rsi
+      state: tail_aquatic_wagging
+
+- type: marking
+  id: LizardTailAquatic
+  bodyPart: Tail
+  sprites:
+  - sprite: Mobs/Customization/reptilian_parts.rsi
+    state: tail_aquatic
+
+- type: marking
+  id: LizardChestFin
+  bodyPart: Chest
+  sprites:
+  - sprite: Mobs/Customization/reptilian_parts.rsi
+    state: body_fin
+
+# Animated
+
+- type: marking
+  id: LizardHornsEasternDragon
+  bodyPart: HeadTop
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/reptilian.rsi
+    state: dragon-antlers-left
+  - sprite: _Goobstation/Mobs/Customization/reptilian.rsi
+    state: dragon-antlers-right

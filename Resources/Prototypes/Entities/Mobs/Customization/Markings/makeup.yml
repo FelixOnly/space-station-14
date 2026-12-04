@@ -1,0 +1,28 @@
+﻿# Ported from Goob-station-Master (Resources\Prototypes\Entities\Mobs\Customization\Markings\makeup.yml)
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: MakeupMothLips
+  bodyPart: Head
+  groupWhitelist: [Moth]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#7e2727"
+  sprites:
+  - sprite: Mobs/Customization/makeup.rsi
+    state: moth_lips
+
+- type: marking
+  id: MakeupMothBlush
+  bodyPart: Head
+  groupWhitelist: [Moth]
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#d39394"
+  sprites:
+  - sprite: Mobs/Customization/makeup.rsi
+    state: moth_blush

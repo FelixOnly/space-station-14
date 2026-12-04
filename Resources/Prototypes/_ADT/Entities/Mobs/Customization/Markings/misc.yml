@@ -1,0 +1,326 @@
+## РђСЂРіСѓРјРµРЅС‚Р°С†РёРё РєРѕРЅРµС‡РЅРѕСЃС‚РµР№
+
+- type: marking
+  id: AugmentsAugArmRight
+  bodyPart: RArm
+  #sponsorOnly: true # Wormix edit
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/augbody.rsi
+      state: r_augarm
+
+- type: marking
+  id: AugmentsAugHandRigh
+  bodyPart: RHand
+  #sponsorOnly: true # Wormix edit
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/augbody.rsi
+      state: r_aughand
+
+- type: marking
+  id: AugmentsAugArmLeft
+  bodyPart: LArm
+  #sponsorOnly: true # Wormix edit
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/augbody.rsi
+      state: l_augarm
+
+- type: marking
+  id: AugmentsAugHandLeft
+  bodyPart: LHand
+  #sponsorOnly: true # Wormix edit
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/augbody.rsi
+      state: l_aughand
+
+- type: marking
+  id: AugmentsAugTorso
+  bodyPart: Chest
+  #sponsorOnly: true # Wormix edit
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/augbody.rsi
+      state: augtorso_m
+
+- type: marking
+  id: AugmentsAugLegRight
+  bodyPart: RLeg
+  #sponsorOnly: true # Wormix edit
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/augbody.rsi
+      state: r_augleg
+
+- type: marking
+  id: AugmentsAugFootRight
+  bodyPart: RFoot
+  #sponsorOnly: true # Wormix edit
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/augbody.rsi
+      state: r_augfoot
+
+- type: marking
+  id: AugmentsAugLegLeft
+  bodyPart: LLeg
+  #sponsorOnly: true # Wormix edit
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/augbody.rsi
+      state: l_augleg
+
+- type: marking
+  id: AugmentsAugFootLeft
+  bodyPart: LFoot
+  #sponsorOnly: true # Wormix edit
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/augbody.rsi
+      state: l_augfoot
+
+## Р РѕР±Рѕ С‚РµР»Рѕ
+
+- type: marking
+  id: AugmentsRoboticArmRight
+  bodyPart: RArm
+  #sponsorOnly: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/robotbody1.rsi
+      state: r_roboarm
+
+- type: marking
+  id: AugmentsRoboticHandRigh
+  bodyPart: RHand
+  #sponsorOnly: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/robotbody1.rsi
+      state: r_robohand
+
+- type: marking
+  id: AugmentsRoboticArmLeft
+  bodyPart: LArm
+  #sponsorOnly: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/robotbody1.rsi
+      state: l_roboarm
+
+- type: marking
+  id: AugmentsRoboticHandLeft
+  bodyPart: LHand
+  #sponsorOnly: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/robotbody1.rsi
+      state: l_robohand
+
+- type: marking
+  id: AugmentsRoboticTorso
+  bodyPart: Chest
+  #sponsorOnly: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/robotbody1.rsi
+      state: robotorso_m
+
+- type: marking
+  id: AugmentsRoboticLegRight
+  bodyPart: RLeg
+  #sponsorOnly: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/robotbody1.rsi
+      state: r_roboleg
+
+- type: marking
+  id: AugmentsRoboticFootRight
+  bodyPart: RFoot
+  #sponsorOnly: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/robotbody1.rsi
+      state: r_robofoot
+
+- type: marking
+  id: AugmentsRoboticLegLeft
+  bodyPart: LLeg
+  #sponsorOnly: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/robotbody1.rsi
+      state: l_roboleg
+
+- type: marking
+  id: AugmentsRoboticFootLeft
+  bodyPart: LFoot
+  #sponsorOnly: false
+  sprites:
+    - sprite: _ADT/Mobs/Customization/augments/robotbody1.rsi
+      state: l_robofoot
+
+## Р’СЃСЏРєРѕРµ С‡РµР»СЋСЃС‚Рё, Р»РёС†Рѕ
+
+- type: marking
+  id: ADTVitiligoHeadL
+  bodyPart: Head
+  forcedColoring: true
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#FFE5D6"
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: vitiligoheadl
+
+- type: marking
+  id: ADTVitiligoHeadR
+  bodyPart: Head
+  forcedColoring: true
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#FFE5D6"
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: vitiligoheadr
+
+- type: marking
+  id: ADTVitiligoHeadJaw
+  bodyPart: Head
+  forcedColoring: true
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#FFE5D6"
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: vitiligoheadjaw
+
+- type: marking
+  id: ADTVitiligoChestF
+  bodyPart: Chest
+  forcedColoring: true
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#FFE5D6"
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: vitiligochestf
+
+- type: marking
+  id: ADTVitiligoChestSpots
+  bodyPart: Chest
+  forcedColoring: true
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#FFE5D6"
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: vitiligochestspots
+
+- type: marking
+  id: ADTVitiligoArmR
+  bodyPart: RArm
+
+  forcedColoring: true
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#FFE5D6"
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: vitiligoarmr
+
+- type: marking
+  id: ADTVitiligoArmL
+  bodyPart: LArm
+  forcedColoring: true
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#FFE5D6"
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: vitiligoarml
+
+- type: marking
+  id: ADTVitiligoHandR
+  bodyPart: RHand
+  forcedColoring: true
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#FFE5D6"
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: vitiligohandr
+
+- type: marking
+  id: ADTVitiligoHandL
+  bodyPart: LHand
+  forcedColoring: true
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#FFE5D6"
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: vitiligohandl
+
+- type: marking
+  id: ADTVitiligoLegR
+  bodyPart: RLeg
+  forcedColoring: true
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#FFE5D6"
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: vitiligolegr
+
+- type: marking
+  id: ADTVitiligoLegL
+  bodyPart: LLeg
+  forcedColoring: true
+  coloring:
+    default:
+      type: !type:SimpleColoring
+        color: "#FFE5D6"
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/markingsbundle1.rsi
+      state: vitiligolegl
+
+# РџРёСЂСЃРёРЅРі
+
+- type: marking
+  id: HumanPiercingEarL
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Human/custom.rsi
+      state: piercing_ear_l
+
+- type: marking
+  id: HumanPiercingEarR
+  bodyPart: Head
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Human/custom.rsi
+      state: piercing_ear_r
+
+- type: marking
+  id: HumanPiercingNavel
+  bodyPart: Chest
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Human/custom.rsi
+      state: piercing_navel
+
+- type: marking
+  id: HumanPiercingNippleL
+  bodyPart: Chest
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Human/custom.rsi
+      state: piercing_nipple_l
+
+- type: marking
+  id: HumanPiercingNippleR
+  bodyPart: Chest
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Human/custom.rsi
+      state: piercing_nipple_r
+
+- type: marking
+  id: HumanPiercingNipple
+  bodyPart: Chest
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Human/custom.rsi
+      state: piercing_nipple

@@ -1,0 +1,103 @@
+- type: marking
+  id: ADTArmTwistingLeft
+  bodyPart: LArm
+  #speciesRestriction: [Human, Reptilian, Demon, Arachnid]
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/scars.rsi
+      state: arm_l_twisting
+
+- type: marking
+  id: ADTArmTwistingRight
+  bodyPart: RArm
+  #speciesRestriction: [Human, Reptilian, Demon, Arachnid]
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/scars.rsi
+      state: arm_r_twisting
+
+- type: marking
+  id: ADTChestBackstabbed
+  bodyPart: Chest
+  #speciesRestriction: [Human, Reptilian, Demon, Arachnid]
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/scars.rsi
+      state: chest_backstabbed
+
+- type: marking
+  id: ADTChestTwistingLeft
+  bodyPart: Chest
+  #speciesRestriction: [Human, Reptilian, Demon, Arachnid]
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/scars.rsi
+      state: chest_l_twisting
+
+- type: marking
+  id: ADTChestTwistingRight
+  bodyPart: Chest
+  #speciesRestriction: [Human, Reptilian, Demon, Arachnid]
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/scars.rsi
+      state: chest_r_twisting
+
+- type: marking
+  id: ADTChestStar
+  bodyPart: Chest
+  #speciesRestriction: [Human, Reptilian, Demon, Arachnid]
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/scars.rsi
+      state: chest_star
+
+- type: marking
+  id: ADTHandTwistingLeft
+  bodyPart: LHand
+  #speciesRestriction: [Human, Reptilian, Demon, Arachnid]
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/scars.rsi
+      state: hand_l_twisting
+
+- type: marking
+  id: ADTHandTwistingRight
+  bodyPart: RHand
+  #speciesRestriction: [Human, Reptilian, Demon, Arachnid]
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/scars.rsi
+      state: hand_r_twisting
+
+- type: marking
+  id: ADTSmileScars
+  bodyPart: Head
+  #speciesRestriction: [Human, Reptilian, Demon, Arachnid]
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/scars.rsi
+      state: head_smile
+
+- type: marking
+  id: ADTHeadTwisting
+  bodyPart: Head
+  #speciesRestriction: [Human, Reptilian, Demon, Arachnid]
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/scars.rsi
+      state: head_twisting
+
+- type: marking
+  id: ADTLegTwistingLeft
+  bodyPart: LLeg
+  #speciesRestriction: [Human, Reptilian, Demon, Arachnid]
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/scars.rsi
+      state: leg_l_twisting
+
+- type: marking
+  id: ADTLegTwistingRight
+  bodyPart: RLeg
+  #speciesRestriction: [Human, Reptilian, Demon, Arachnid]
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/scars.rsi
+      state: leg_r_twisting
+
+- type: marking
+  id: ADTTorsoIncision
+  bodyPart: Chest
+  #speciesRestriction: [Human, Reptilian, Demon, Arachnid]
+  sprites:
+    - sprite: _ADT/Mobs/Customization/Frontier/scars.rsi
+      state: torso_incision

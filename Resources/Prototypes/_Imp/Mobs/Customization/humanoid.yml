@@ -11,3 +11,148 @@
   sprites:
   - sprite: _Impstation/Mobs/Customization/Humanoid/hair.rsi
     state: susienobangs
+
+- type: marking
+  id: TattooAnchor
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#3894C5"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: anchor
+
+- type: marking
+  id: TattooHeartL
+  bodyPart: LArm
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ff254c"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/larm.rsi
+    state: heart
+
+- type: marking
+  id: ProstheticShoulderL
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#E4E4E4"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: prostheticshoulderleft
+
+- type: marking
+  id: TattooHeartR
+  bodyPart: RArm
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ff254c"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/rarm.rsi
+    state: heart
+
+- type: marking
+  id: TattooCode2
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: code2
+
+- type: marking
+  id: TattooCode4
+  bodyPart: RArm
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/rarm.rsi
+    state: code4
+
+- type: marking
+  id: ProstheticShoulderR
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#E4E4E4"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: prostheticshoulderright
+
+- type: marking
+  id: TattooCode1
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: code1
+
+- type: marking
+  id: TattooCode3
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: code3
+
+- type: marking
+  id: TattooCode5
+  bodyPart: RArm
+  forcedColoring: false
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#ffffff"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/rarm.rsi
+    state: code5
+
+- type: marking
+  id: TattooVinesHumanoid
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#379d0e"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: vines
+
+- type: marking
+  id: TattooDragon
+  bodyPart: Chest
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: dragontattoo1
+  - sprite: _Impstation/Mobs/Customization/Humanoid/chest.rsi
+    state: dragontattoo2

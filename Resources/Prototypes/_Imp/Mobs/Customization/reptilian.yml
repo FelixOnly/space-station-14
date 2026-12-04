@@ -1,0 +1,58 @@
+# Ported from Impstation
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: Fangs
+  bodyPart: Snout
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+        color: "#FFFFFF"
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Reptilian/snout.rsi
+    state: fangs
+
+- type: marking
+  id: HijabSimpleLizard
+  bodyPart: HeadSide
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Reptilian/headside.rsi
+    state: hijabsimple
+
+- type: marking
+  id: BurqaSolidLizard
+  bodyPart: HeadSide
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Reptilian/headside.rsi
+    state: burqa
+
+- type: marking
+  id: HijabFashionableLizard
+  bodyPart: HeadSide
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Reptilian/headside.rsi
+    state: hijabchic
+
+- type: marking
+  id: TichelFashionableLizard
+  bodyPart: HeadSide
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Reptilian/headside.rsi
+    state: tichelfashionable
+
+# HeadTop
+
+- type: marking
+  id: TichelSimpleLizard
+  bodyPart: HeadSide
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Reptilian/headside.rsi
+    state: tichelsimple
+
+- type: marking
+  id: NiqabLizard
+  bodyPart: HeadSide
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Reptilian/headside.rsi
+    state: niqab

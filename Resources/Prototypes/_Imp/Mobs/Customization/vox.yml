@@ -1,0 +1,18 @@
+# Ported from Impstation
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: VoxTailSplit2
+  bodyPart: Tail
+  forcedColoring: true
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Vox/tail.rsi
+    state: split
+
+- type: marking
+  id: VoxTailShort1
+  bodyPart: Tail
+  forcedColoring: true
+  sprites:
+  - sprite: _Impstation/Mobs/Customization/Vox/tail.rsi
+    state: short

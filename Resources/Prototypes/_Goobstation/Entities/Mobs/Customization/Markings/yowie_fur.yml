@@ -1,0 +1,110 @@
+# Ported from Goob-station-Master
+# Source repo is AGPL-3.0-or-later; assets CC-BY-SA 3.0 unless noted
+
+- type: marking
+  id: YowieFurFeetLeft
+  bodyPart: LFoot
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_feet_left
+
+- type: marking
+  id: YowieFurHead
+  bodyPart: Head
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_head
+
+- type: marking
+  id: YowieFurLegRight
+  bodyPart: RLeg
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_leg_right
+
+- type: marking
+  id: YowieFurLegLeft
+  bodyPart: LLeg
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_leg_left
+
+- type: marking
+  id: YowieFurFeetRight
+  bodyPart: RFoot
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_feet_right
+
+- type: marking
+  id: YowieFurArmRight
+  bodyPart: RArm
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_arm_right
+
+- type: marking
+  id: YowieFurArmLeft
+  bodyPart: LArm
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_arm_left
+
+- type: marking
+  id: YowieFurGroin
+  bodyPart: Groin
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_groin
+
+- type: marking
+  id: YowieFurChest
+  bodyPart: Chest
+  coloring:
+    default:
+      type:
+        !type:SimpleColoring
+          color: "#FFFFFF"
+  sprites:
+  - sprite: _Goobstation/Mobs/Customization/yowie_fur.rsi
+    state: yowie_fur_chest
