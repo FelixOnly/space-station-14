@@ -86,7 +86,11 @@ public sealed partial class HumanoidCharacterProfileV1
     public int Age;
 
     [DataField]
-    public int Height; //WL-Changes: Height
+    public float Height; //WL-Changes: Height. EE edit - height: legacy WL files store cm (130-200), Goobstation/Wormix-Station-14 files store a multiplier
+
+    // EE edit - height
+    [DataField]
+    public float Width = 1f;
 
     [DataField]
     public Sex Sex;
@@ -134,7 +138,9 @@ public sealed partial class HumanoidCharacterProfileV1
     //WL-Changes: Records end
     public HumanoidCharacterProfile ToV2()
     {
-        return new(Name, FlavorText, OocText, ERPStatus, Species, CustomSpeciesName, TTSVoice, Age, Height, Sex, GetDefaultVoice(Species, Sex), Gender, Appearance.ToV2(Species), SpawnPriority, JobPriorities, PreferenceUnavailable, JobSubnames, AntagPreferences, TraitPreferences, new Dictionary<ProtoId<TraitPrototype>, int>(), Loadouts, JobUnblockings, MedicalRecord, SecurityRecord, EmploymentRecord, FullName, DateOfBirth, Confederation, BrainSource, Country, Skills); //Wormix-Changes; Wormix fiches
+        // EE edit - height: legacy cm -> multiplier
+        var height = Height > 10f ? Height / HumanoidCharacterProfile.LegacyHeightBase : Height;
+        return new HumanoidCharacterProfile(Name, FlavorText, OocText, ERPStatus, Species, CustomSpeciesName, TTSVoice, Age, height, Sex, GetDefaultVoice(Species, Sex), Gender, Appearance.ToV2(Species), SpawnPriority, JobPriorities, PreferenceUnavailable, JobSubnames, AntagPreferences, TraitPreferences, new Dictionary<ProtoId<TraitPrototype>, int>(), Loadouts, JobUnblockings, MedicalRecord, SecurityRecord, EmploymentRecord, FullName, DateOfBirth, Confederation, BrainSource, Country, Skills).WithWidth(Width); //Wormix-Changes; Wormix fiches
     }
 
     // In V2 voices are stored as a separate database entry, this picks the default for the species and sex, which would give the same voice as pre-nubody.

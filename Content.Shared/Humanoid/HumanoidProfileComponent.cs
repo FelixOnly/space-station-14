@@ -52,11 +52,17 @@ public sealed partial class HumanoidProfileComponent : Component
     public ProtoId<TTSVoicePrototype> TTSVoice { get; set; } = HumanoidProfileSystem.DefaultVoice;
     // Corvax-TTS-End
 
-    // WL-Height-Start
-    [DataField("height"), AutoNetworkedField]
-    [ViewVariables] public int Height = 165;
+    // EE edit - height-Start
+    // Goobstation: port EE height/width sliders
+    [DataField, AutoNetworkedField]
+    [ViewVariables]
+    public float Height = 1f;
+
+    [DataField, AutoNetworkedField]
+    [ViewVariables]
+    public float Width = 1f;
+    // EE edit - height-End
 
     [DataField, AutoNetworkedField]
     public string BrainSource = string.Empty;
-    // WL-Height-End
 }

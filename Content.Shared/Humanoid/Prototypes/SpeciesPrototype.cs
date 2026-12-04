@@ -158,6 +158,63 @@ public sealed partial class SpeciesPrototype : IPrototype
     public int MaxItemHeight = 140;
     // WL-Height-End
 
+    // EE edit - height-Start
+    // Goobstation: port EE height/width sliders
+    /// <summary>
+    ///     The minimum height and width ratio for this species.
+    /// </summary>
+    [DataField]
+    public float SizeRatio = 1.2f;
+
+    /// <summary>
+    ///     The minimum height for this species.
+    /// </summary>
+    [DataField]
+    public float MinHeightScale = 0.80f;
+
+    /// <summary>
+    ///     The default height for this species.
+    /// </summary>
+    [DataField]
+    public float DefaultHeightScale = 1f;
+
+    /// <summary>
+    ///     The maximum height for this species.
+    /// </summary>
+    [DataField]
+    public float MaxHeightScale = 1.20f;
+
+    /// <summary>
+    ///     The minimum width for this species.
+    /// </summary>
+    [DataField]
+    public float MinWidthScale = 0.85f;
+
+    /// <summary>
+    ///     The default width for this species.
+    /// </summary>
+    [DataField]
+    public float DefaultWidthScale = 1f;
+
+    /// <summary>
+    ///     The maximum width for this species.
+    /// </summary>
+    [DataField]
+    public float MaxWidthScale = 1.15f;
+
+    /// <summary>
+    ///     The average height in centimeters for this species, used to calculate player facing height values in UI elements.
+    /// </summary>
+    [DataField]
+    public float AverageHeight = 176.1f;
+
+    /// <summary>
+    ///     The average shoulder-to-shoulder width in cm for this species, used to calculate player facing width values in UI elements.
+    /// </summary>
+    [DataField]
+    public float AverageWidth = 40f;
+    // EE edit - height-End
+
     /// <summary>
     ///     The Style used for the guidebook info link in the character profile editor
     /// </summary>

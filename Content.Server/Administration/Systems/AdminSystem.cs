@@ -20,6 +20,7 @@ using Content.Shared.Mind;
 using Content.Shared.PDA;
 using Content.Shared.Players.PlayTimeTracking;
 using Content.Shared.Popups;
+using Content.Shared.Preferences; // EE edit - height
 using Content.Shared.Roles;
 using Content.Shared.Roles.Jobs;
 using Content.Shared.StationRecords;
@@ -157,12 +158,13 @@ public sealed partial class AdminSystem : EntitySystem
         }
     }
     //
-    // WL-Height
-    public void HeightChange(EntityUid player, int value)
+    // EE edit - height
+    public void HeightWidthChange(EntityUid player, int heightCm, int widthCm)
     {
         if (TryComp<HumanoidProfileComponent>(player, out var humanoid))
         {
-            _profile.SetHeight(player, value);
+            _profile.SetHeightCm((player, humanoid), heightCm);
+            _profile.SetWidthCm((player, humanoid), widthCm);
         }
     }
     // Corvax WL end

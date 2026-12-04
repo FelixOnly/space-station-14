@@ -211,7 +211,7 @@ namespace Content.Server.Preferences.Managers
                 customSpecie,
                 TTSVoice, // Corvax-TTS
                 profile.Age,
-                profile.Height, // WL-Heights
+                profile.HeightScale ?? profile.Height / HumanoidCharacterProfile.LegacyHeightBase, // EE edit - height
                 sex,
                 voice,
                 gender,

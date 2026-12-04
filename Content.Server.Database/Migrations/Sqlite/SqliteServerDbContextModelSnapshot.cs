@@ -1205,6 +1205,11 @@ namespace Content.Server.Database.Migrations.Sqlite
                         .HasColumnType("INTEGER")
                         .HasColumnName("height");
 
+                    // EE edit - height
+                    b.Property<float?>("HeightScale")
+                        .HasColumnType("REAL")
+                        .HasColumnName("height_scale");
+
                     b.Property<byte[]>("Markings")
                         .HasColumnType("jsonb")
                         .HasColumnName("markings");

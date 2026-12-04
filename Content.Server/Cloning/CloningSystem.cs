@@ -81,7 +81,7 @@ public sealed partial class CloningSystem : SharedCloningSystem
 
         CopySkills(original, clone.Value); // WL-Skills
 
-        _profile.ApplyHeight(clone.Value); // WL-Changes-HeightFix
+        _profile.ApplyScale(clone.Value); // WL-Changes-HeightFix
 
         // Add equipment first so that SetEntityName also renames the ID card.
         if (settings.CopyEquipment != null)
