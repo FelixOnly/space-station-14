@@ -1,6 +1,7 @@
 using Robust.Shared.Serialization;
 using Robust.Shared.Audio;
 using Robust.Shared.Utility;
+using Robust.Shared.GameStates; // Orion
 using System.Numerics;
 
 namespace Content.Shared.Paper;
@@ -32,26 +33,26 @@ public partial struct StampDisplayInfo
     // WL-Changes-end
 };
 
-[RegisterComponent]
+[RegisterComponent, NetworkedComponent, AutoGenerateComponentState] // Orion
 public sealed partial class StampComponent : Component
 {
     /// <summary>
     ///     The loc string name that will be stamped to the piece of paper on examine.
     /// </summary>
-    [DataField]
+    [DataField, AutoNetworkedField] // Orion
     public string StampedName { get; set; } = "stamp-component-stamped-name-default";
 
     /// <summary>
     ///     The sprite state of the stamp to display on the paper from paper Sprite path.
     /// </summary>
-    [DataField]
+    [DataField, AutoNetworkedField] // Orion
     public string StampState { get; set; } = "paper_stamp-generic";
 
     /// <summary>
     /// The color of the ink used by the stamp in UIs
     /// </summary>
 
-    [DataField("stampedColor")]
+    [DataField("stampedColor"), AutoNetworkedField] // Orion
     public Color StampedColor = Color.FromHex("#BB3232");
 
     /// <summary>

@@ -33,6 +33,9 @@ uplink-exploding-syndicate-bomb-fake-desc = A training bomb carefully made to lo
 uplink-travel-camera-name = Travel Camera
 uplink-travel-camera-desc = Stun people with your photography skills and the conveniently legal camera flash. Makes you look like a tourist.
 
+uplink-stamp-chameleon-name = Holographic Chameleon Stamp
+uplink-stamp-chameleon-desc = A holographic stamp that can imitate any other stamp. Change the imprint text, color and appearance through its interface.
+
 uplink-smuggler-satchel-name = Smuggler's Satchel
 uplink-smuggler-satchel-desc = A handy, suspicious looking satchel. Just flat enough to fit underneath floor tiles.
 
