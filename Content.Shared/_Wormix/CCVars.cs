@@ -24,5 +24,11 @@ public sealed partial class CCVars
     /// </summary>
     public static readonly CVarDef<string> DiscordVoteResultsWebhook =
         CVarDef.Create("discord.vote_webhook_alt", string.Empty, CVar.SERVERONLY | CVar.CONFIDENTIAL);
+
+    /// <summary>
+    ///     Client-side archive of the user's chat shortcuts (ChatsanPlus).
+    /// </summary>
+    public static readonly CVarDef<string> ShortArchive =
+        CVarDef.Create("Short.archive", "", CVar.CLIENTONLY | CVar.ARCHIVE);
 }
 // Wormix-Changes-end

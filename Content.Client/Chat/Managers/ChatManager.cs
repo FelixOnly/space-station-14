@@ -5,6 +5,13 @@ using Content.Shared.Chat;
 using Robust.Client.Console;
 using Robust.Shared.Utility;
 
+// Wormix-Changes-start
+using Robust.Shared.Configuration;
+using Content.Shared._Wormix.ChatsanPlus;
+using static Content.Shared._Wormix.ChatsanPlus.ChatsanPlusSystem;
+using static Content.Shared.CCVar.CCVars;
+// Wormix-Changes-end
+
 namespace Content.Client.Chat.Managers;
 
 internal sealed partial class ChatManager : IChatManager
@@ -13,12 +20,30 @@ internal sealed partial class ChatManager : IChatManager
     [Dependency] private IClientAdminManager _adminMgr = default!;
     [Dependency] private IEntitySystemManager _systems = default!;
 
+    // Wormix-Changes-start
+    [Dependency] private IConfigurationManager _cfg = default!;
+
+    private ChatsanPlusApplier? _shortApplier;
+
+    private ChatsanPlusApplier GetShortApplier()
+    {
+        // Built lazily once and rebuilt only when Short.archive changes:
+        // SendMessage is a per-message hot path.
+        return _shortApplier ??= ChatsanPlusApplier.Build(
+            ChatsanPlusSystem.Deserialize(_cfg.GetCVar(ShortArchive)));
+    }
+    // Wormix-Changes-end
+
     private ISawmill _sawmill = default!;
 
     public void Initialize()
     {
         _sawmill = Logger.GetSawmill("chat");
         _sawmill.Level = LogLevel.Info;
+
+        // Wormix-Changes-start
+        _cfg.OnValueChanged(ShortArchive, _ => _shortApplier = null);
+        // Wormix-Changes-end
     }
 
     public void SendAdminAlert(string message)
@@ -75,6 +100,18 @@ internal sealed partial class ChatManager : IChatManager
             // TODO sepearate radio and say into separate commands.
             case ChatSelectChannel.Radio:
             case ChatSelectChannel.Local:
+                // Wormix-Changes-start
+                var (applied, isEmote) = GetShortApplier().Apply(str);
+
+                if (isEmote)
+                {
+                    _consoleHost.ExecuteCommand($"me \"{CommandParsing.Escape(applied)}\"");
+                    return;
+                }
+
+                str = applied;
+                // Wormix-Changes-end
+
                 _consoleHost.ExecuteCommand($"say \"{CommandParsing.Escape(str)}\"");
                 break;
 
@@ -82,19 +119,19 @@ internal sealed partial class ChatManager : IChatManager
                 _consoleHost.ExecuteCommand($"whisper \"{CommandParsing.Escape(str)}\"");
                 break;
 
-            // Orion-Edit-Start
+            // Wormix-Changes-start
             // Goobstation - Starlight collective mind port
             case ChatSelectChannel.CollectiveMind:
                 _consoleHost.ExecuteCommand($"cmsay \"{CommandParsing.Escape(str)}\"");
                 break;
-            // Orion-Edit-End
+            // Wormix-Changes-end
 
             default:
                 throw new ArgumentOutOfRangeException(nameof(channel), channel, null);
         }
     }
 
-    // Orion-Edit-Start
+    // Wormix-Changes-start
     // Goobstation - Starlight collective mind port
     public event Action? PermissionsUpdated;
 
@@ -102,5 +139,5 @@ internal sealed partial class ChatManager : IChatManager
     {
         PermissionsUpdated?.Invoke();
     }
-    // Orion-Edit-End
+    // Wormix-Changes-end
 }
